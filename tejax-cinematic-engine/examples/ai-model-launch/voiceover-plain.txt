@@ -1,0 +1,11 @@
+Meet Claude Opus five point five, built for long-running work.
+Your everyday agentic coding model, engineered by Anthropic.
+One million context, one hundred twenty-eight K output, at four dollars per million.
+Adaptive thinking stays on automatically across coding and knowledge tasks.
+Multimodal text and image input with fast, structured output.
+Drop Claude Opus five five straight into your terminal or agent SDK.
+Eighty-seven point two on O S World, eighteen hundred Elo on Briefcase.
+Sixty-two point three on Frontier S W E, seventy-two point three on search.
+Full repository context, massive token headroom, half the heavy-tier cost.
+Think longer. Build further.
+Precision motion. Tayjax.

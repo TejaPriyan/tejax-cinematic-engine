@@ -1,0 +1,131 @@
+1
+00:00:00,140 --> 00:00:01,185
+Meet Claude Fable five
+
+2
+00:00:01,195 --> 00:00:02,668
+point two Anthropic's newest
+
+3
+00:00:02,679 --> 00:00:03,383
+frontier model
+
+4
+00:00:04,060 --> 00:00:05,107
+One million context one
+
+5
+00:00:05,116 --> 00:00:06,398
+hundred twenty-eight K output
+
+6
+00:00:06,487 --> 00:00:07,403
+thirty percent faster
+
+7
+00:00:08,060 --> 00:00:08,984
+In real testing it
+
+8
+00:00:08,996 --> 00:00:09,894
+even built a working
+
+9
+00:00:09,906 --> 00:00:11,388
+operating system from scratch
+
+10
+00:00:12,060 --> 00:00:13,123
+Eight dollars input with
+
+11
+00:00:13,133 --> 00:00:13,893
+Fast Mode up to
+
+12
+00:00:13,903 --> 00:00:15,063
+two point five times
+
+13
+00:00:15,074 --> 00:00:15,390
+quicker
+
+14
+00:00:16,060 --> 00:00:17,277
+Beyond code it designed
+
+15
+00:00:17,289 --> 00:00:18,753
+three working circuit boards
+
+16
+00:00:20,060 --> 00:00:21,473
+Robotics jumped to sixty-four
+
+17
+00:00:21,484 --> 00:00:22,937
+point nine on RoboDojo
+
+18
+00:00:22,949 --> 00:00:23,270
+Sim
+
+19
+00:00:24,060 --> 00:00:24,818
+It solved two open
+
+20
+00:00:24,829 --> 00:00:26,305
+black-hole problems and formalized
+
+21
+00:00:26,316 --> 00:00:27,389
+Fermat's Last Theorem
+
+22
+00:00:28,060 --> 00:00:29,525
+Hardware physics proofs and
+
+23
+00:00:29,535 --> 00:00:31,009
+robotics verified in thirty
+
+24
+00:00:31,019 --> 00:00:31,400
+hours
+
+25
+00:00:32,060 --> 00:00:32,988
+Sixty-nine point nine on
+
+26
+00:00:32,995 --> 00:00:33,940
+Frontier S W E
+
+27
+00:00:34,048 --> 00:00:35,038
+eighty-nine point three on
+
+28
+00:00:35,046 --> 00:00:35,514
+O S World
+
+29
+00:00:36,060 --> 00:00:37,418
+Live across Claude API
+
+30
+00:00:37,614 --> 00:00:38,955
+Bedrock Google Cloud and
+
+31
+00:00:38,966 --> 00:00:39,389
+Foundry
+
+32
+00:00:40,060 --> 00:00:42,213
+Longer runs Zero compromise
+
+33
+00:00:42,558 --> 00:00:43,254
+Tayjax

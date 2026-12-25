@@ -1,0 +1,60 @@
+{
+  "name": "TEJAX",
+  "creator": "TEJAX",
+  "tagline": "PRECISION MOTION",
+  "colors": {
+    "primary": {
+      "pure_black": "#050505",
+      "deep_black": "#0A0A0A",
+      "tejax_red": "#FF3030",
+      "pure_white": "#FFFFFF"
+    },
+    "secondary": {
+      "metallic_silver": "#C9CDD2",
+      "dark_graphite": "#1A1B1E",
+      "subtle_grey": "#6B6F76",
+      "red_glow": "rgba(255,48,48,0.45)"
+    }
+  },
+  "allowed_accent_colors": [
+    "#050505",
+    "#0A0A0A",
+    "#FF3030",
+    "#FFFFFF",
+    "#C9CDD2",
+    "#1A1B1E",
+    "#6B6F76"
+  ],
+  "avoid": [
+    "rainbow palettes",
+    "excess neon",
+    "generic AI stock visuals",
+    "unnecessary gradients",
+    "static slideshows",
+    "repeating zoom transitions"
+  ],
+  "typography": {
+    "display": "Inter / Helvetica Neue / Liberation Sans, weight 900, uppercase, tracking -0.02em",
+    "mono": "JetBrains Mono / DejaVu Sans Mono, uppercase, tracking 0.18em",
+    "min_body_px_1080": 26,
+    "max_chars_per_headline_line": 14
+  },
+  "logo": {
+    "style": "signature",
+    "wordmark": "TEJAX",
+    "bug": {
+      "position": "top-left inside safe area",
+      "font_px": 30,
+      "tracking": "0.34em",
+      "show_from_seconds": 1.6
+    },
+    "outro": "particle assembly -> crisp lock-up + red rule + studio sign-off"
+  },
+  "safe_area_1080x1920": {
+    "top": 250,
+    "bottom": 380,
+    "left": 72,
+    "right": 130,
+    "note": "clear of Instagram Reels UI (profile row top, caption/actions bottom/right)"
+  }
+}

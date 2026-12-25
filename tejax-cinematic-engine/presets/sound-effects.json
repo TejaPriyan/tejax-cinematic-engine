@@ -1,0 +1,34 @@
+{
+  "licence": "all SFX are synthesised procedurally by scripts/generate_sfx.py (numpy) - original, royalty-free",
+  "events": {
+    "whoosh": {
+      "when": "~transition overlap window, ends at the boundary",
+      "level_db": -18
+    },
+    "impact": {
+      "when": "transition end (strong beat)",
+      "level_db": -14
+    },
+    "riser": {
+      "when": "1.5s before major scene changes",
+      "level_db": -20
+    },
+    "click": {
+      "when": "UI / terminal / stat reveal",
+      "level_db": -24
+    },
+    "logo_hit": {
+      "when": "outro wordmark lock-up",
+      "level_db": -12
+    }
+  },
+  "mix": {
+    "sfx_master_db": -12,
+    "duck_under_speech_db": -10,
+    "peak_ceiling_dbfs": -3
+  },
+  "rules": [
+    "uploaded music stays the primary mix; SFX only added with permission",
+    "skip loud SFX during narration"
+  ]
+}

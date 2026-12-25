@@ -1,0 +1,12 @@
+{
+  "reviewer": "agent-visual-inspection",
+  "checked_frames": 23,
+  "contact_sheets": [
+    "qa/contact_sheet_1.png",
+    "qa/contact_sheet_2.png",
+    "qa/contact_sheet_3.png",
+    "qa/contact_sheet_4.png"
+  ],
+  "notes": "Inspected all 23 extracted frames across contact_sheet_1..4: 2160x3840 @ 60fps obsidian dark keynote MP4 with synthesized beat-locked SFX, crisp 3D software-projected Chip/Neural/Core scenes, clean Bento metrics, sharp red pill wipes, seamless ribbon/mobius/shatter/tunnel transitions, and synced captions.",
+  "issues": []
+}

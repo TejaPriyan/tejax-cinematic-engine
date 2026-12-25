@@ -1,0 +1,166 @@
+{
+  "events": [
+    {
+      "time": 3.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "torus-wrap"
+    },
+    {
+      "time": 4.0,
+      "type": "impact",
+      "for": "torus-wrap"
+    },
+    {
+      "time": 7.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "bento-morph"
+    },
+    {
+      "time": 8.0,
+      "type": "impact",
+      "for": "bento-morph"
+    },
+    {
+      "time": 11.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "liquid-glass-wipe"
+    },
+    {
+      "time": 12.0,
+      "type": "impact",
+      "for": "liquid-glass-wipe"
+    },
+    {
+      "time": 15.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "ribbon-wrap"
+    },
+    {
+      "time": 16.0,
+      "type": "impact",
+      "for": "ribbon-wrap"
+    },
+    {
+      "time": 14.8,
+      "type": "riser",
+      "dur": 1.2
+    },
+    {
+      "time": 19.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "chip-dive"
+    },
+    {
+      "time": 20.0,
+      "type": "impact",
+      "for": "chip-dive"
+    },
+    {
+      "time": 23.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "shatter-reassemble"
+    },
+    {
+      "time": 24.0,
+      "type": "impact",
+      "for": "shatter-reassemble"
+    },
+    {
+      "time": 27.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "mobius-wrap"
+    },
+    {
+      "time": 28.0,
+      "type": "impact",
+      "for": "mobius-wrap"
+    },
+    {
+      "time": 31.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "ink-bleed"
+    },
+    {
+      "time": 32.0,
+      "type": "impact",
+      "for": "ink-bleed"
+    },
+    {
+      "time": 35.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "infinite-scroll-wrap"
+    },
+    {
+      "time": 36.0,
+      "type": "impact",
+      "for": "infinite-scroll-wrap"
+    },
+    {
+      "time": 34.8,
+      "type": "riser",
+      "dur": 1.2
+    },
+    {
+      "time": 39.5,
+      "type": "whoosh",
+      "dur": 0.5,
+      "for": "parallax-tunnel-wrap"
+    },
+    {
+      "time": 40.0,
+      "type": "impact",
+      "for": "parallax-tunnel-wrap"
+    },
+    {
+      "time": 38.8,
+      "type": "riser",
+      "dur": 1.2
+    },
+    {
+      "time": 4.081,
+      "type": "click"
+    },
+    {
+      "time": 20.085,
+      "type": "click"
+    },
+    {
+      "time": 20.415,
+      "type": "click"
+    },
+    {
+      "time": 20.745,
+      "type": "click"
+    },
+    {
+      "time": 28.087,
+      "type": "click"
+    },
+    {
+      "time": 32.089,
+      "type": "click"
+    },
+    {
+      "time": 32.419,
+      "type": "click"
+    },
+    {
+      "time": 32.749,
+      "type": "click"
+    },
+    {
+      "time": 40.011,
+      "type": "logo_hit"
+    }
+  ],
+  "licence": "procedurally synthesised, royalty-free"
+}

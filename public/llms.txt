@@ -1,0 +1,7 @@
+# TEJAX Cinematic Engine — Word-Synced Keynote & Reels Motion Studio
+
+> Interactive Next.js 16 motion graphics studio and reusable AI skill featuring 40+ live optical and wrapping transitions, WordBoundary speech alignment, beat/energy analysis, SRT captions, and downloadable skill bundle.
+
+- Live Studio: https://tejapriyan-cinematic-engine.vercel.app/
+- Repository: https://github.com/TejaPriyan/tejax-cinematic-engine
+- Author: Teja Priyan (https://github.com/TejaPriyan)

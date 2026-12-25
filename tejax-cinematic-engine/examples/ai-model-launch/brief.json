@@ -1,0 +1,94 @@
+{
+  "subject": "Claude Opus 5.5",
+  "title": "Claude Opus 5.5 - TEJAX Editorial Reel",
+  "brand": "TEJAX",
+  "creator": "TEJAX",
+  "content": {
+    "hook": {"lines": ["CLAUDE", "OPUS 5.5"], "kicker": "THE AGENTIC DAILY DRIVER"},
+    "identity": {
+      "kicker": "ANTHROPIC · OPUS LINE",
+      "headline": "MEET\nOPUS 5.5",
+      "bgWord": "OPUS",
+      "marquee": "CLAUDE OPUS 5.5 · 1M CONTEXT · 128K OUTPUT · $4 INPUT · $20 OUTPUT",
+      "lines": ["MODEL ID · claude-opus-5-5", "THINKING · ADAPTIVE (ALWAYS ON)", "FOCUS · AGENTIC CODING"]
+    },
+    "bento_core": {
+      "kicker": "CORE ARCHITECTURE",
+      "headline": "BUILT FOR\nREAL WORK",
+      "marquee": "1M TOKEN CONTEXT · 128K MAX OUTPUT · $4 PER MTOK INPUT · TEXT + IMAGE",
+      "cards": [
+        {"tag": "01 / CONTEXT", "value": "1M", "title": "TOKEN WINDOW", "sub": "LONG-HORIZON CODEBASES", "accent": true},
+        {"tag": "02 / OUTPUT", "value": "128K", "title": "MAX OUTPUT", "sub": "FULL REPO EDITS"},
+        {"tag": "03 / INPUT", "value": "$4", "title": "PER MTOK IN", "sub": "$20 PER MTOK OUT"},
+        {"tag": "04 / INPUTS", "value": "MULTI", "title": "TEXT + IMAGE", "sub": "TEXT OUTPUT"}
+      ]
+    },
+    "kinetic": {
+      "kicker": "ADAPTIVE REASONING",
+      "headline": "THINKING\nALWAYS ON",
+      "highlight": "LONG-RUNNING WORK",
+      "marquee": "AGENTIC CODING · KNOWLEDGE WORK · LONG-RUNNING WORK · VERIFIED",
+      "lines": ["AGENTIC CODING", "KNOWLEDGE WORK", "LONG-RUNNING WORK", "SELF-VERIFICATION"]
+    },
+    "chip": {"kicker": "SILICON ARCHITECTURE", "headline": "ADAPTIVE\nTHINKING", "lines": ["THINKING · ALWAYS ON", "INPUT · TEXT + IMAGE", "CONTEXT · 1M TOKENS"]},
+    "terminal": {
+      "kicker": "SPEC SHEET · ILLUSTRATIVE VIEW",
+      "headline": "THE SPECS\nAT A GLANCE",
+      "marquee": "MODEL ID · claude-opus-5-5 · CONTEXT 1M · OUTPUT 128K · $4 / $20",
+      "terminal": [
+        "$ model --describe claude-opus-5-5",
+        "provider      anthropic",
+        "thinking      adaptive (always on)",
+        "input         text + image",
+        "output        text",
+        "context       1M tokens",
+        "max output    128K tokens"
+      ]
+    },
+    "bento_bench": {
+      "kicker": "VERIFIED BENCHMARKS · ANTHROPIC",
+      "headline": "PROVEN AT\nEVERY TASK",
+      "marquee": "87.2% OSWORLD 2.1 · 62.3% FRONTIERSWE V2 · 72.3% WANDR · 1800 ELO",
+      "cards": [
+        {"tag": "COMPUTER USE", "value": "87.2%", "title": "OSWORLD 2.1", "sub": "OFFLINE EVAL", "accent": true},
+        {"tag": "CODING", "value": "62.3%", "title": "FRONTIERSWE V2", "sub": "AGENTIC FIXES"},
+        {"tag": "SEARCH", "value": "72.3%", "title": "WANDR SCORE", "sub": "DEEP RESEARCH"},
+        {"tag": "KNOWLEDGE", "value": "1800", "title": "AA-BRIEFCASE", "sub": "ELO RATING"}
+      ]
+    },
+    "tunnel": {"kicker": "WORKFLOW SCALE", "headline": "BUILT TO LAST", "lines": ["CODE", "REASON", "VERIFY", "SHIP"]},
+    "neural": {"kicker": "LONG CONTEXT", "headline": "1M TOKENS\nOF CONTEXT"},
+    "stats": {
+      "kicker": "BY THE NUMBERS",
+      "headline": "THE NUMBERS",
+      "stats": [
+        {"label": "CONTEXT WINDOW · TOKENS", "value": 1, "suffix": "M", "source": "docs.claude.com · models overview"},
+        {"label": "MAX OUTPUT · TOKENS", "value": 128, "suffix": "K", "source": "docs.claude.com · models overview"},
+        {"label": "INPUT PRICE · PER MTOK", "value": 4, "prefix": "$", "source": "docs.claude.com · models overview"}
+      ]
+    },
+    "core": {"kicker": "OPUS 5.5", "headline": "THINK LONGER.\nBUILD FURTHER."},
+    "outro": {"kicker": "PRECISION MOTION", "lines": ["TEJAX STUDIO"]}
+  },
+  "facts": [
+    {"claim": "Claude Opus 5.5 is positioned for long-running agentic coding and knowledge work", "source": "https://docs.claude.com/en/docs/about-claude/models/overview", "verified": true},
+    {"claim": "API model ID is claude-opus-5-5", "source": "https://docs.claude.com/en/docs/about-claude/models/overview", "verified": true},
+    {"claim": "Context window is 1M tokens; max output is 128K tokens", "source": "https://docs.claude.com/en/docs/about-claude/models/overview", "verified": true},
+    {"claim": "Standard price is $4 per million input tokens and $20 per million output tokens", "source": "https://docs.claude.com/en/docs/about-claude/models/overview", "verified": true},
+    {"claim": "Supports text and image input, text output; adaptive thinking is always on", "source": "https://docs.claude.com/en/docs/about-claude/models/overview", "verified": true},
+    {"claim": "Anthropic benchmarks: OSWorld 2.1 87.2%, FrontierSWE v2 62.3%, WANDR 72.3%, AA-Briefcase v1.1 1800 Elo", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "verified": true}
+  ],
+  "voiceover": [
+    "[0.0-4.0s] Meet Claude Opus five-point-five—built for long-running work.",
+    "[3.5-8.0s] Your everyday agentic coding model, engineered by Anthropic.",
+    "[7.5-12.0s] One million context, one hundred twenty-eight K output, four dollars per million.",
+    "[11.5-16.0s] Adaptive thinking stays on automatically across coding and knowledge tasks.",
+    "[15.5-20.0s] Multimodal text and image input with fast, structured output.",
+    "[19.5-24.0s] Drop claude-opus-five-five straight into your terminal or agent SDK.",
+    "[23.5-28.0s] Eighty-seven point two on OSWorld. Eighteen hundred Elo on Briefcase.",
+    "[27.5-32.0s] Sixty-two point three on FrontierSWE, seventy-two point three on search.",
+    "[31.5-36.0s] Full repository context, massive token headroom, half the heavy-tier cost.",
+    "[35.5-40.0s] Think longer. Build further.",
+    "[39.5-45.0s] Precision motion. Tejax."
+  ]
+}

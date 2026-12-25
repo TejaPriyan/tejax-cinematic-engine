@@ -1,0 +1,109 @@
+{
+  "profiles": {
+    "instagram_reel": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "aspect": "9:16",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "crf": 20,
+      "audio_codec": "aac",
+      "audio_bitrate": "320k",
+      "audio_sample_rate": 48000,
+      "color_space": "bt709"
+    },
+    "instagram_reel_60": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "aspect": "9:16",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "crf": 21,
+      "audio_codec": "aac",
+      "audio_bitrate": "320k",
+      "audio_sample_rate": 48000,
+      "color_space": "bt709"
+    },
+    "instagram_reel_4k": {
+      "width": 1080,
+      "height": 1920,
+      "scale": 2,
+      "output_width": 2160,
+      "output_height": 3840,
+      "fps": 60,
+      "aspect": "9:16",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "crf": 18,
+      "x264_preset": "medium",
+      "image_format": "jpeg",
+      "jpeg_quality": 95,
+      "audio_codec": "aac",
+      "audio_bitrate": "320k",
+      "audio_sample_rate": 48000,
+      "color_space": "bt709"
+    },
+    "instagram_reel_4k_30": {
+      "width": 1080,
+      "height": 1920,
+      "scale": 2,
+      "output_width": 2160,
+      "output_height": 3840,
+      "fps": 30,
+      "aspect": "9:16",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "crf": 18,
+      "x264_preset": "medium",
+      "image_format": "jpeg",
+      "jpeg_quality": 95,
+      "audio_codec": "aac",
+      "audio_bitrate": "320k",
+      "audio_sample_rate": 48000,
+      "color_space": "bt709"
+    },
+    "instagram_square": {
+      "width": 1080,
+      "height": 1080,
+      "fps": 30,
+      "aspect": "1:1",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "crf": 20,
+      "audio_codec": "aac",
+      "audio_bitrate": "320k",
+      "audio_sample_rate": 48000,
+      "color_space": "bt709"
+    },
+    "youtube_1080p": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "aspect": "16:9",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "crf": 20,
+      "audio_codec": "aac",
+      "audio_bitrate": "320k",
+      "audio_sample_rate": 48000,
+      "color_space": "bt709"
+    },
+    "preview_draft": {
+      "width": 540,
+      "height": 960,
+      "fps": 30,
+      "aspect": "9:16",
+      "codec": "h264",
+      "crf": 28,
+      "scale": 0.5
+    }
+  },
+  "qa": {
+    "duration_tolerance_s": 0.1,
+    "min_score": 90,
+    "black_frame_luma": 16,
+    "clip_peak_db": -0.1
+  }
+}

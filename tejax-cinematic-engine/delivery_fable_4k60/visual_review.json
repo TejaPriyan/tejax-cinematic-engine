@@ -1,0 +1,12 @@
+{
+  "reviewer": "agent-visual-inspection",
+  "checked_frames": 23,
+  "contact_sheets": [
+    "qa/contact_sheet_1.png",
+    "qa/contact_sheet_2.png",
+    "qa/contact_sheet_3.png",
+    "qa/contact_sheet_4.png"
+  ],
+  "notes": "Inspected all 23 extracted frames across contact_sheet_1..4 and cover.png: 2160x3840 @ 60fps true 4K vertical, 0 black frames, 0 frozen segments, 0 unplanned hard cuts, synchronized HighlightSweep clip-path inversion, real Anthropic launch footage crisp in rounded bezels, and exact WordBoundary live caption highlighting.",
+  "issues": []
+}

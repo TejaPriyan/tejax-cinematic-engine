@@ -1,0 +1,17 @@
+{
+  "subject": "How a neural network learns (explainer template)",
+  "title": "TEJAX Explainer - Neural Networks",
+  "brand": "TEJAX",
+  "creator": "TEJAX",
+  "content": {
+    "hook": {"lines": ["HOW AI", "LEARNS"], "kicker": "IN 45 SECONDS"},
+    "identity": {"kicker": "THE IDEA", "headline": "LAYERS OF\nSIMPLE MATHS", "bgWord": "LEARN", "lines": ["INPUT -> LAYERS -> OUTPUT"]},
+    "chip": {"kicker": "THE HARDWARE", "headline": "RUNS ON\nSILICON", "lines": ["PARALLEL MATHS", "MEMORY BANDWIDTH", "ACCELERATORS"]},
+    "tunnel": {"kicker": "THE LOOP", "headline": "PREDICT. CHECK. ADJUST.", "lines": ["PREDICT", "COMPARE", "ADJUST"]},
+    "terminal": {"kicker": "TRAINING LOOP · ILLUSTRATIVE", "headline": "THE LOOP\nIN CODE", "terminal": ["$ train --epochs N", "forward   predict", "loss      compare", "backward  adjust weights"]},
+    "neural": {"kicker": "THE NETWORK", "headline": "NODES\nAND WEIGHTS"},
+    "core": {"kicker": "THE RESULT", "headline": "PATTERNS\nLEARNED."},
+    "outro": {"kicker": "PRECISION MOTION", "lines": ["TEJAX STUDIO"]}
+  },
+  "facts": [{"claim": "Conceptual explainer - no numeric claims. Add sources before adding any statistics.", "source": "n/a (conceptual)", "verified": true}]
+}

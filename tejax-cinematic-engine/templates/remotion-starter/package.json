@@ -1,0 +1,22 @@
+{
+  "name": "tejax-remotion-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TEJAX Cinematic Engine - data-driven Remotion starter (2D + software-projected 3D, no WebGL required)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts TejaxReel out/video.mp4 --props=./props.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.546",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "remotion": "4.0.546"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "ffmpeg-static": "^5.2.0",
+    "typescript": "5.9.3"
+  }
+}

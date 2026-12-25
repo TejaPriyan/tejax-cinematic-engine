@@ -1,0 +1,21 @@
+{
+  "overall": 100.0,
+  "categories": {
+    "technical_rendering": 100.0,
+    "audio_synchronization": 100.0,
+    "transition_continuity": 100.0,
+    "typography_quality": 100.0,
+    "storytelling": 100.0,
+    "visual_quality": 100.0,
+    "motion_consistency": 100.0,
+    "brand_consistency": 100.0,
+    "overall_polish": 100.0
+  },
+  "defects": [],
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "ok": true,
+    "scene_count": 11
+  }
+}

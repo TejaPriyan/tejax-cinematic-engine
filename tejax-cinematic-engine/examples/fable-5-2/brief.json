@@ -1,0 +1,132 @@
+{
+  "subject": "Claude Fable 5.2",
+  "title": "Claude Fable 5.2 - TEJAX White Editorial Reel",
+  "brand": "TEJAX",
+  "creator": "TEJAX",
+  "theme": "light",
+  "content": {
+    "hook": {
+      "kicker": "ANTHROPIC · NOV 9, 2026",
+      "lines": ["CLAUDE", "FABLE 5.2"]
+    },
+    "bento_specs": {
+      "kicker": "ARCHITECTURE · claude-fable-5-2",
+      "headline": "BUILT FOR\nHARD WORK",
+      "marquee": "1M CONTEXT · 128K OUTPUT · 30% FASTER · ADAPTIVE THINKING",
+      "cards": [
+        {"tag": "01 / CONTEXT", "value": "1M", "title": "TOKEN WINDOW", "sub": "DEFAULT & MAX", "accent": true},
+        {"tag": "02 / OUTPUT", "value": "128K", "title": "MAX TOKENS", "sub": "SYNCHRONOUS API"},
+        {"tag": "03 / SPEED", "value": "+30%", "title": "FASTER GEN", "sub": "VS FABLE 5.1"},
+        {"tag": "04 / EFFORT", "value": "HIGH", "title": "THINKING", "sub": "ALWAYS ON"}
+      ]
+    },
+    "footage_os": {
+      "kicker": "AGENTIC CODING · REAL DEMO",
+      "headline": "WRITES AN\nENTIRE OS",
+      "lines": ["FRONTIERSWE V2 · 69.9%", "OSWORLD 2.1 · 89.3%", "OS BUILT FROM SCRATCH"],
+      "media": {
+        "src": "media/fable-5-2/anthropic_os.mp4",
+        "badge": "ANTHROPIC LAUNCH FOOTAGE",
+        "source": "anthropic.com/claude-fable-and-mythos-5-2",
+        "caption": "Laptop running an operating system built by Claude"
+      }
+    },
+    "kinetic_speed": {
+      "kicker": "FAST MODE & PRICING",
+      "headline": "BUILT TO\nORCHESTRATE",
+      "highlight": "2.5X FAST MODE",
+      "marquee": "$8 INPUT · $40 OUTPUT · $0.20 CACHE READ · 2.5X FAST MODE",
+      "lines": ["30% FASTER DEFAULT", "2.5X FAST MODE", "$8 PER MTOK INPUT", "MULTI-DAY AGENTS"]
+    },
+    "footage_pcb": {
+      "kicker": "HARDWARE ENGINEERING",
+      "headline": "DESIGNS REAL\nCIRCUIT BOARDS",
+      "lines": ["3 WORKING ELECTRONIC DEVICES", "DESIGNED FROM SCRATCH"],
+      "media": {
+        "src": "media/fable-5-2/anthropic_pcb.mp4",
+        "badge": "ANTHROPIC LAUNCH FOOTAGE",
+        "source": "anthropic.com/claude-fable-and-mythos-5-2",
+        "caption": "Circuit board layout designed and manufactured"
+      }
+    },
+    "footage_robot": {
+      "kicker": "EMBODIED ROBOTICS",
+      "headline": "CONTROLS\nROBOT ARMS",
+      "lines": ["ROBODOJO SIM · 64.9%", "UP FROM 27.6% ON 5.1"],
+      "media": {
+        "src": "media/fable-5-2/anthropic_robot.mp4",
+        "badge": "ANTHROPIC LAUNCH FOOTAGE",
+        "source": "anthropic.com/claude-fable-and-mythos-5-2",
+        "caption": "Dual robot arms solving physical manipulation"
+      }
+    },
+    "footage_bio": {
+      "kicker": "SCIENCE & PROOFS",
+      "headline": "SOLVES REAL\nSCIENCE",
+      "lines": ["BLACK HOLES · 2 OPEN PROOFS", "FERMAT LAST THEOREM · 30 HRS"],
+      "media": {
+        "src": "media/fable-5-2/anthropic_bio.mp4",
+        "badge": "ANTHROPIC RESEARCH CLIP",
+        "source": "anthropic.com/claude-fable-and-mythos-5-2",
+        "caption": "Protein capsid simulation and scientific modeling"
+      }
+    },
+    "bento_feats": {
+      "kicker": "PRERELEASE BREAKTHROUGHS",
+      "headline": "REAL WORLD\nPROOF",
+      "marquee": "3 DEVICES · 2 BLACK HOLE PROOFS · 30H FERMAT · 64.9% ROBODOJO",
+      "cards": [
+        {"tag": "HARDWARE", "value": "3", "title": "WORKING DEVICES", "sub": "FROM SCRATCH", "accent": true},
+        {"tag": "PHYSICS", "value": "2", "title": "BLACK HOLE PROOFS", "sub": "OPEN PROBLEMS"},
+        {"tag": "MATHS", "value": "30H", "title": "FERMAT THEOREM", "sub": "FORMALIZED"},
+        {"tag": "ROBOTICS", "value": "64.9%", "title": "ROBODOJO SIM", "sub": "VS 27.6% IN 5.1"}
+      ]
+    },
+    "stats": {
+      "kicker": "VERIFIED BENCHMARKS",
+      "headline": "THE NUMBERS",
+      "stats": [
+        {"label": "FRONTIERSWE V2 · CODING", "value": 69.9, "decimals": 1, "suffix": "%", "source": "anthropic.com · fable 5.2"},
+        {"label": "OSWORLD 2.1 · COMPUTER USE", "value": 89.3, "decimals": 1, "suffix": "%", "source": "anthropic.com · fable 5.2"},
+        {"label": "TERMINAL-BENCH-SCIENCE", "value": 74.6, "decimals": 1, "suffix": "%", "source": "anthropic.com · fable 5.2"}
+      ]
+    },
+    "terminal": {
+      "kicker": "API DEPLOYMENT · ILLUSTRATIVE",
+      "headline": "SHIP WITH\nFABLE 5.2",
+      "marquee": "CLAUDE API · BEDROCK · GOOGLE CLOUD · MICROSOFT FOUNDRY",
+      "terminal": [
+        "$ claude --model claude-fable-5-2[1m]",
+        "context       1,000,000 tokens",
+        "max_output    128,000 tokens",
+        "thinking      adaptive (effort=high)",
+        "pricing       $8/MTok in · $40/MTok out",
+        "fast_mode     up to 2.5x ($16 / $80)"
+      ]
+    },
+    "outro": {
+      "kicker": "PRECISION MOTION",
+      "lines": ["TEJAX STUDIO"]
+    }
+  },
+  "voiceover": [
+    "[0.0-4.0s] Meet Claude Fable five-point-two—Anthropic's newest frontier model.",
+    "[3.5-8.0s] One million context, one hundred twenty-eight K output, thirty percent faster.",
+    "[7.5-12.0s] In real testing, it even built a working operating system from scratch.",
+    "[11.5-16.0s] Eight dollars input, with Fast Mode up to two-point-five times quicker.",
+    "[15.5-20.0s] Beyond code, it designed three real working circuit boards.",
+    "[19.5-24.0s] Robotics jumped to sixty-four point nine on RoboDojo Sim.",
+    "[23.5-28.0s] It solved two open black-hole problems and formalized Fermat's Last Theorem.",
+    "[27.5-32.0s] Hardware, physics, proofs, and robotics—verified in thirty hours.",
+    "[31.5-36.0s] Sixty-nine point nine on FrontierSWE. Eighty-nine point three on OSWorld.",
+    "[35.5-40.0s] Live across Claude API, Bedrock, Google Cloud, and Foundry.",
+    "[39.5-45.0s] Longer runs. Zero compromise. Tejax."
+  ],
+  "facts": [
+    {"claim": "Claude Fable 5.2 (claude-fable-5-2) released November 9, 2026 for demanding reasoning and long-horizon agentic work", "source": "https://platform.claude.com/docs/en/models/fable-5-2/overview", "verified": true},
+    {"claim": "1M token context window, 128K max output, adaptive thinking always on, standard pricing $8/MTok input and $40/MTok output", "source": "https://platform.claude.com/docs/en/models/fable-5-2/overview", "verified": true},
+    {"claim": "Generates outputs up to 30% faster than Fable 5.1; optional Fast Mode runs up to 2.5x faster ($16/$80 per MTok)", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "verified": true},
+    {"claim": "Prerelease testing built a working OS, designed 3 electronic devices from scratch, solved 2 open black hole physics problems, and formalized Fermat's Last Theorem in 30 hours", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "verified": true},
+    {"claim": "Benchmarks: FrontierSWE v2 69.9%, OSWorld 2.1 89.3%, Terminal-Bench-Science 0.1 74.6%, RoboDojo Sim 64.9% (vs 27.6% on Fable 5.1)", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "verified": true}
+  ]
+}

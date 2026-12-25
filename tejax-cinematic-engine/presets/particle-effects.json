@@ -1,0 +1,44 @@
+{
+  "modes": {
+    "dust": {
+      "count": [
+        30,
+        60
+      ],
+      "use": "ambient depth"
+    },
+    "flow": {
+      "count": [
+        40,
+        80
+      ],
+      "use": "energy streams"
+    },
+    "explosion": {
+      "count": [
+        110,
+        190
+      ],
+      "use": "impacts on strong beats"
+    },
+    "assemble": {
+      "count": [
+        300,
+        1700
+      ],
+      "use": "logo/text formation via sampleTextPoints"
+    },
+    "network": {
+      "count": [
+        30,
+        60
+      ],
+      "use": "data/AI context"
+    }
+  },
+  "rules": [
+    "max two particle layers per scene",
+    "never fill the full screen with glow",
+    "additive blending only for sparks"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "video": "C:\\Users\\vasanthi\\Downloads\\develop-tejax-cinematic-engine\\tejax-cinematic-engine\\delivery_opus_4k60\\final.mp4",
+  "checks": [
+    {
+      "name": "resolution",
+      "status": "pass",
+      "detail": "2160x3840"
+    },
+    {
+      "name": "frame_rate",
+      "status": "pass",
+      "detail": "60.000 fps"
+    },
+    {
+      "name": "duration",
+      "status": "pass",
+      "detail": "45.013s (expected 45.0s)"
+    },
+    {
+      "name": "video_codec",
+      "status": "pass",
+      "detail": "h264 High"
+    },
+    {
+      "name": "pixel_format",
+      "status": "pass",
+      "detail": "yuv420p"
+    },
+    {
+      "name": "color_space",
+      "status": "pass",
+      "detail": "bt709 (Rec.709 expected)"
+    },
+    {
+      "name": "frame_count",
+      "status": "pass",
+      "detail": "2700 frames (expected 2700) - missing/dup frames if different"
+    },
+    {
+      "name": "audio_codec",
+      "status": "pass",
+      "detail": "aac"
+    },
+    {
+      "name": "audio_sample_rate",
+      "status": "pass",
+      "detail": "48000 Hz"
+    },
+    {
+      "name": "av_sync_duration",
+      "status": "pass",
+      "detail": "audio 45.01s vs video 45.01s"
+    },
+    {
+      "name": "audio_clipping",
+      "status": "pass",
+      "detail": "peak -4.1 dBFS"
+    },
+    {
+      "name": "audio_level",
+      "status": "pass",
+      "detail": "mean -20.4 dBFS"
+    },
+    {
+      "name": "black_frames",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "name": "frozen_video",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "name": "unplanned_hard_cuts",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "name": "first_second_motion",
+      "status": "pass",
+      "detail": "mean frame diff 2.27 in first second"
+    },
+    {
+      "name": "final_frame",
+      "status": "pass",
+      "detail": "last-frame mean luma 35.6"
+    },
+    {
+      "name": "motion_continuity",
+      "status": "pass",
+      "detail": "longest near-static run 0.02s"
+    },
+    {
+      "name": "frames_extracted",
+      "status": "pass",
+      "detail": "23 frames -> C:\\Users\\vasanthi\\Downloads\\develop-tejax-cinematic-engine\\tejax-cinematic-engine\\delivery_opus_4k60\\qa\\frames (inspect visually!)"
+    }
+  ],
+  "metrics": {
+    "width": 2160,
+    "height": 3840,
+    "fps": 60.0,
+    "duration": 45.013,
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "file_mb": 233.59,
+    "bitrate_kbps": 41515,
+    "frames": 2700,
+    "audio_max_db": -4.1,
+    "audio_mean_db": -20.4,
+    "black_regions": [],
+    "hard_cut_spikes": [
+      15.73,
+      15.75,
+      15.77,
+      19.77,
+      19.78,
+      19.8
+    ],
+    "median_frame_diff": 1.272,
+    "planned_transition_spikes": [
+      15.73,
+      15.75,
+      15.77,
+      19.77,
+      19.78,
+      19.8
+    ],
+    "frames_extracted": 23,
+    "contact_sheets": [
+      "C:\\Users\\vasanthi\\Downloads\\develop-tejax-cinematic-engine\\tejax-cinematic-engine\\delivery_opus_4k60\\qa\\contact_sheet_1.png",
+      "C:\\Users\\vasanthi\\Downloads\\develop-tejax-cinematic-engine\\tejax-cinematic-engine\\delivery_opus_4k60\\qa\\contact_sheet_2.png",
+      "C:\\Users\\vasanthi\\Downloads\\develop-tejax-cinematic-engine\\tejax-cinematic-engine\\delivery_opus_4k60\\qa\\contact_sheet_3.png",
+      "C:\\Users\\vasanthi\\Downloads\\develop-tejax-cinematic-engine\\tejax-cinematic-engine\\delivery_opus_4k60\\qa\\contact_sheet_4.png"
+    ]
+  }
+}

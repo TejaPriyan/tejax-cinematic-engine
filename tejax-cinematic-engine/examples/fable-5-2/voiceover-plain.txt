@@ -1,0 +1,11 @@
+Meet Claude Fable five point two, Anthropic's newest frontier model.
+One million context, one hundred twenty-eight K output, thirty percent faster.
+In real testing, it even built a working operating system from scratch.
+Eight dollars input, with Fast Mode up to two point five times quicker.
+Beyond code, it designed three working circuit boards.
+Robotics jumped to sixty-four point nine on RoboDojo Sim.
+It solved two open black-hole problems and formalized Fermat's Last Theorem.
+Hardware, physics, proofs, and robotics, verified in thirty hours.
+Sixty-nine point nine on Frontier S W E, eighty-nine point three on O S World.
+Live across Claude API, Bedrock, Google Cloud, and Foundry.
+Longer runs. Zero compromise. Tayjax.

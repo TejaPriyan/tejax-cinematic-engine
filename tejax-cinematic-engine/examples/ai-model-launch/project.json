@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "title": "Claude Opus 5.5 - TEJAX Editorial Reel",
+    "subject": "Claude Opus 5.5",
+    "brand": "TEJAX",
+    "creator": "TEJAX",
+    "theme": "dark",
+    "showCaptions": true,
+    "colorGrade": "natural",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "durationSeconds": 45.0,
+    "audioFile": "audio/opus_voiceover.mp3",
+    "safeArea": {
+      "top": 250,
+      "bottom": 380,
+      "left": 72,
+      "right": 130
+    },
+    "sfxFile": "audio/sfx.wav",
+    "sfxVolume": 0.5
+  },
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "type": "hook",
+      "start": 0.0,
+      "duration": 4.0,
+      "kicker": "THE AGENTIC DAILY DRIVER",
+      "lines": [
+        "CLAUDE",
+        "OPUS 5.5"
+      ],
+      "exitStyle": "scale-down",
+      "revealAt": 0.5,
+      "notes": "Obsidian editorial hook",
+      "transitionOut": {
+        "type": "torus-wrap",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "s02_identity",
+      "type": "headline",
+      "start": 3.5,
+      "duration": 4.5,
+      "kicker": "ANTHROPIC · OPUS LINE",
+      "headline": "MEET\nOPUS 5.5",
+      "typoStyle": "mask-clip",
+      "exitStyle": "slide-up",
+      "bgWord": "OPUS",
+      "marquee": "CLAUDE OPUS 5.5 · 1M CONTEXT · 128K OUTPUT · $4 INPUT · $20 OUTPUT",
+      "lines": [
+        "MODEL ID · claude-opus-5-5",
+        "THINKING · ADAPTIVE (ALWAYS ON)",
+        "FOCUS · AGENTIC CODING"
+      ],
+      "revealAt": 4.001,
+      "notes": "Swiss dark editorial reveal with MaskClipGradient & synced bullets",
+      "transitionOut": {
+        "type": "bento-morph",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "s03_bento_core",
+      "type": "bento",
+      "start": 7.5,
+      "duration": 4.5,
+      "kicker": "CORE ARCHITECTURE",
+      "headline": "BUILT FOR\nREAL WORK",
+      "marquee": "1M TOKEN CONTEXT · 128K MAX OUTPUT · $4 PER MTOK INPUT · TEXT + IMAGE",
+      "exitStyle": "slide-up",
+      "cards": [
+        {
+          "tag": "01 / CONTEXT",
+          "value": "1M",
+          "numericValue": 1,
+          "suffix": "M",
+          "title": "TOKEN WINDOW",
+          "sub": "LONG-HORIZON CODEBASES",
+          "accent": true,
+          "syncKeywords": ["million", "context"]
+        },
+        {
+          "tag": "02 / OUTPUT",
+          "value": "128K",
+          "numericValue": 128,
+          "suffix": "K",
+          "title": "MAX OUTPUT",
+          "sub": "FULL REPO EDITS",
+          "syncKeywords": ["twenty-eight", "output"]
+        },
+        {
+          "tag": "03 / INPUT",
+          "value": "$4",
+          "numericValue": 4,
+          "prefix": "$",
+          "title": "PER MTOK IN",
+          "sub": "$20 PER MTOK OUT",
+          "syncKeywords": ["four", "dollars", "million"]
+        },
+        {
+          "tag": "04 / INPUTS",
+          "value": "MULTI",
+          "title": "TEXT + IMAGE",
+          "sub": "TEXT OUTPUT",
+          "syncKeywords": ["million"]
+        }
+      ],
+      "revealAt": 8.002,
+      "notes": "Apple Keynote Bento spec grid synced to voice cues",
+      "transitionOut": {
+        "type": "liquid-glass-wipe",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "s04_kinetic",
+      "type": "kinetic",
+      "start": 11.5,
+      "duration": 4.5,
+      "kicker": "ADAPTIVE REASONING",
+      "headline": "THINKING\nALWAYS ON",
+      "highlight": "LONG-RUNNING WORK",
+      "marquee": "AGENTIC CODING · KNOWLEDGE WORK · LONG-RUNNING WORK · VERIFIED",
+      "lines": [
+        "AGENTIC CODING",
+        "KNOWLEDGE WORK",
+        "LONG-RUNNING WORK",
+        "SELF-VERIFICATION"
+      ],
+      "exitStyle": "scale-down",
+      "revealAt": 12.003,
+      "notes": "Kinetic typography poster with SplitFlap & UnderlineWipe",
+      "transitionOut": {
+        "type": "ribbon-wrap",
+        "duration": 0.5,
+        "word": "OPUS"
+      }
+    },
+    {
+      "id": "s05_chip",
+      "type": "chip",
+      "start": 15.5,
+      "duration": 4.5,
+      "kicker": "SILICON ARCHITECTURE",
+      "headline": "ADAPTIVE\nTHINKING",
+      "lines": [
+        "THINKING · ALWAYS ON",
+        "INPUT · TEXT + IMAGE",
+        "CONTEXT · 1M TOKENS"
+      ],
+      "exitStyle": "scale-down",
+      "revealAt": 16.004,
+      "notes": "3D AI silicon architecture dive",
+      "transitionOut": {
+        "type": "chip-dive",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "s06_terminal",
+      "type": "terminal",
+      "start": 19.5,
+      "duration": 4.5,
+      "kicker": "SPEC SHEET · ILLUSTRATIVE VIEW",
+      "headline": "THE SPECS\nAT A GLANCE",
+      "marquee": "MODEL ID · claude-opus-5-5 · CONTEXT 1M · OUTPUT 128K · $4 / $20",
+      "exitStyle": "blur-away",
+      "terminal": [
+        "$ model --describe claude-opus-5-5",
+        "provider      anthropic",
+        "thinking      adaptive (always on)",
+        "input         text + image",
+        "output        text",
+        "context       1M tokens",
+        "max output    128K tokens"
+      ],
+      "revealAt": 20.005,
+      "notes": "Linear/Apple style dark terminal panel",
+      "transitionOut": {
+        "type": "shatter-reassemble",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "s07_bento_bench",
+      "type": "bento",
+      "start": 23.5,
+      "duration": 4.5,
+      "kicker": "VERIFIED BENCHMARKS · ANTHROPIC",
+      "headline": "PROVEN AT\nEVERY TASK",
+      "marquee": "87.2% OSWORLD 2.1 · 62.3% FRONTIERSWE V2 · 72.3% WANDR · 1800 ELO",
+      "exitStyle": "slide-up",
+      "cards": [
+        {
+          "tag": "COMPUTER USE",
+          "value": "87.2%",
+          "numericValue": 87.2,
+          "decimals": 1,
+          "suffix": "%",
+          "title": "OSWORLD 2.1",
+          "sub": "OFFLINE EVAL",
+          "accent": true,
+          "syncKeywords": ["eighty-seven", "world"]
+        },
+        {
+          "tag": "CODING",
+          "value": "62.3%",
+          "numericValue": 62.3,
+          "decimals": 1,
+          "suffix": "%",
+          "title": "FRONTIERSWE V2",
+          "sub": "AGENTIC FIXES",
+          "syncKeywords": ["world"]
+        },
+        {
+          "tag": "SEARCH",
+          "value": "72.3%",
+          "numericValue": 72.3,
+          "decimals": 1,
+          "suffix": "%",
+          "title": "WANDR SCORE",
+          "sub": "DEEP RESEARCH",
+          "syncKeywords": ["eighteen"]
+        },
+        {
+          "tag": "KNOWLEDGE",
+          "value": "1800",
+          "numericValue": 1800,
+          "title": "AA-BRIEFCASE",
+          "sub": "ELO RATING",
+          "syncKeywords": ["eighteen", "briefcase"]
+        }
+      ],
+      "revealAt": 24.006,
+      "notes": "Verified Opus 5.5 benchmark bento grid",
+      "transitionOut": {
+        "type": "mobius-wrap",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "s08_neural",
+      "type": "neural",
+      "start": 27.5,
+      "duration": 4.5,
+      "kicker": "LONG CONTEXT",
+      "headline": "1M TOKENS\nOF CONTEXT",
+      "exitStyle": "slide-up",
+      "revealAt": 28.007,
+      "notes": "3D sphere-to-network morph",
+      "transitionOut": {
+        "type": "ink-bleed",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "s09_stats",
+      "type": "stats",
+      "start": 31.5,
+      "duration": 4.5,
+      "kicker": "BY THE NUMBERS",
+      "headline": "THE NUMBERS",
+      "exitStyle": "slide-up",
+      "stats": [
+        {
+          "label": "CONTEXT WINDOW · TOKENS",
+          "value": 1,
+          "suffix": "M",
+          "source": "docs.claude.com · models overview",
+          "syncKeywords": ["repository", "context"]
+        },
+        {
+          "label": "MAX OUTPUT · TOKENS",
+          "value": 128,
+          "suffix": "K",
+          "source": "docs.claude.com · models overview",
+          "syncKeywords": ["massive", "token", "headroom"]
+        },
+        {
+          "label": "INPUT PRICE · PER MTOK",
+          "value": 4,
+          "prefix": "$",
+          "source": "docs.claude.com · models overview",
+          "syncKeywords": ["half", "heavy-tier", "cost"]
+        }
+      ],
+      "revealAt": 32.009,
+      "notes": "Elevated dark Bento metric cards",
+      "transitionOut": {
+        "type": "infinite-scroll-wrap",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "s10_core",
+      "type": "core",
+      "start": 35.5,
+      "duration": 4.5,
+      "kicker": "OPUS 5.5",
+      "headline": "THINK LONGER.\nBUILD FURTHER.",
+      "exitStyle": "blur-away",
+      "revealAt": 36.01,
+      "notes": "Monolith 3D climax + CharReveal",
+      "transitionOut": {
+        "type": "parallax-tunnel-wrap",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "s11_outro",
+      "type": "outro",
+      "start": 39.5,
+      "duration": 5.5,
+      "kicker": "PRECISION MOTION",
+      "lines": [
+        "TEJAX STUDIO"
+      ],
+      "revealAt": 40.011,
+      "notes": "TEJAX obsidian signature lock-up"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Claude Opus 5.5 is positioned for long-running agentic coding and knowledge work",
+      "source": "https://docs.claude.com/en/docs/about-claude/models/overview",
+      "verified": true
+    },
+    {
+      "claim": "API model ID is claude-opus-5-5",
+      "source": "https://docs.claude.com/en/docs/about-claude/models/overview",
+      "verified": true
+    },
+    {
+      "claim": "Context window is 1M tokens; max output is 128K tokens",
+      "source": "https://docs.claude.com/en/docs/about-claude/models/overview",
+      "verified": true
+    },
+    {
+      "claim": "Standard price is $4 per million input tokens and $20 per million output tokens",
+      "source": "https://docs.claude.com/en/docs/about-claude/models/overview",
+      "verified": true
+    },
+    {
+      "claim": "Supports text and image input, text output; adaptive thinking is always on",
+      "source": "https://docs.claude.com/en/docs/about-claude/models/overview",
+      "verified": true
+    },
+    {
+      "claim": "Anthropic benchmarks: OSWorld 2.1 87.2%, FrontierSWE v2 62.3%, WANDR 72.3%, AA-Briefcase v1.1 1800 Elo",
+      "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "subject": "Product reveal (template)",
+  "title": "TEJAX Product Reveal",
+  "brand": "TEJAX",
+  "creator": "TEJAX",
+  "content": {
+    "hook": {
+      "lines": [
+        "MEET",
+        "AURA ONE"
+      ],
+      "kicker": "REPLACE WITH YOUR PRODUCT"
+    },
+    "identity": {
+      "kicker": "PRODUCT NAME · CATEGORY",
+      "headline": "THE NEW\nAURA ONE",
+      "bgWord": "AURA",
+      "lines": [
+        "MAKER · YOUR BRAND",
+        "CATEGORY · YOUR CATEGORY"
+      ]
+    },
+    "chip": {
+      "kicker": "INSIDE",
+      "headline": "ENGINEERED\nINSIDE",
+      "lines": [
+        "FEATURE ONE",
+        "FEATURE TWO",
+        "FEATURE THREE"
+      ]
+    },
+    "tunnel": {
+      "kicker": "WHY IT MATTERS",
+      "headline": "THREE REASONS",
+      "lines": [
+        "SPEED",
+        "CRAFT",
+        "DESIGN"
+      ]
+    },
+    "terminal": {
+      "kicker": "SPECS · ILLUSTRATIVE VIEW",
+      "headline": "THE SPECS",
+      "terminal": [
+        "$ product --describe aura-one",
+        "spec_a     <verified value>",
+        "spec_b     <verified value>"
+      ]
+    },
+    "neural": {
+      "kicker": "TECHNOLOGY",
+      "headline": "SMART\nBY DESIGN"
+    },
+    "core": {
+      "kicker": "AURA ONE",
+      "headline": "BUILT TO\nLAST."
+    },
+    "outro": {
+      "kicker": "PRECISION MOTION",
+      "lines": [
+        "TEJAX STUDIO"
+      ]
+    }
+  },
+  "facts": [
+    {
+      "claim": "PLACEHOLDER - replace every on-screen claim with a sourced fact",
+      "source": "https://example.com",
+      "verified": false
+    }
+  ]
+}

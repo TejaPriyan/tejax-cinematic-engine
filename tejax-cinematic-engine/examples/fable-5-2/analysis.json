@@ -1,0 +1,3258 @@
+{
+  "schema": "tejax.audio-analysis/1",
+  "source": {
+    "file": "test_track.wav",
+    "codec": "pcm_s16le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "container_duration": "45.000000"
+  },
+  "duration": 45.0,
+  "estimated_bpm": 119.97,
+  "bpm_confidence": 0.889,
+  "bpm_candidates": [
+    {
+      "bpm": 118.0,
+      "share": 0.889
+    },
+    {
+      "bpm": 124.0,
+      "share": 0.083
+    },
+    {
+      "bpm": 152.0,
+      "share": 0.028
+    }
+  ],
+  "bpm_manual_override": false,
+  "time_signature_assumed": "4/4",
+  "beats": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.501,
+    4.001,
+    4.501,
+    5.001,
+    5.501,
+    6.001,
+    6.501,
+    7.002,
+    7.502,
+    8.002,
+    8.502,
+    9.002,
+    9.502,
+    10.002,
+    10.502,
+    11.003,
+    11.503,
+    12.003,
+    12.503,
+    13.003,
+    13.503,
+    14.003,
+    14.504,
+    15.004,
+    15.504,
+    16.004,
+    16.504,
+    17.004,
+    17.504,
+    18.005,
+    18.505,
+    19.005,
+    19.505,
+    20.005,
+    20.505,
+    21.005,
+    21.506,
+    22.006,
+    22.506,
+    23.006,
+    23.506,
+    24.006,
+    24.506,
+    25.007,
+    25.507,
+    26.007,
+    26.507,
+    27.007,
+    27.507,
+    28.007,
+    28.508,
+    29.008,
+    29.508,
+    30.008,
+    30.508,
+    31.008,
+    31.508,
+    32.009,
+    32.509,
+    33.009,
+    33.509,
+    34.009,
+    34.509,
+    35.009,
+    35.509,
+    36.01,
+    36.51,
+    37.01,
+    37.51,
+    38.01,
+    38.51,
+    39.01,
+    39.511,
+    40.011,
+    40.511,
+    41.011,
+    41.511,
+    42.011,
+    42.511,
+    43.012,
+    43.512,
+    44.012,
+    44.512
+  ],
+  "beat_strength": [
+    0.071,
+    0.006,
+    0.018,
+    0.011,
+    0.036,
+    0.008,
+    0.018,
+    0.013,
+    0.028,
+    0.003,
+    0.004,
+    0.004,
+    0.142,
+    0.166,
+    0.142,
+    0.114,
+    0.034,
+    0.045,
+    0.033,
+    0.048,
+    0.037,
+    0.049,
+    0.037,
+    0.047,
+    0.071,
+    0.022,
+    0.076,
+    0.026,
+    0.089,
+    0.111,
+    0.148,
+    0.108,
+    0.035,
+    0.007,
+    0.018,
+    0.012,
+    0.153,
+    0.179,
+    0.148,
+    0.12,
+    0.021,
+    0.06,
+    0.028,
+    0.075,
+    0.039,
+    0.073,
+    0.061,
+    0.05,
+    0.031,
+    0.034,
+    0.03,
+    0.023,
+    0.032,
+    0.024,
+    0.035,
+    0.024,
+    0.059,
+    0.026,
+    0.075,
+    0.025,
+    0.073,
+    0.061,
+    0.05,
+    0.064,
+    0.02,
+    0.03,
+    0.023,
+    0.032,
+    0.028,
+    0.08,
+    0.082,
+    0.098,
+    0.049,
+    0.005,
+    0.0,
+    0.039,
+    0.187,
+    0.164,
+    0.164,
+    0.226,
+    0.023,
+    0.023,
+    0.035,
+    0.023,
+    0.035,
+    0.024,
+    0.032,
+    0.027,
+    0.0
+  ],
+  "downbeats": [
+    2.0,
+    4.001,
+    6.001,
+    8.002,
+    10.002,
+    12.003,
+    14.003,
+    16.004,
+    18.005,
+    20.005,
+    22.006,
+    24.006,
+    26.007,
+    28.007,
+    30.008,
+    32.009,
+    34.009,
+    36.01,
+    38.01,
+    40.011,
+    42.011,
+    44.012
+  ],
+  "strong_beats": [
+    2.0,
+    4.001,
+    6.001,
+    7.002,
+    8.002,
+    10.002,
+    12.003,
+    14.003,
+    16.004,
+    18.005,
+    19.005,
+    20.005,
+    22.006,
+    24.006,
+    26.007,
+    28.007,
+    30.008,
+    32.009,
+    34.009,
+    36.01,
+    38.01,
+    39.01,
+    40.011,
+    42.011,
+    44.012
+  ],
+  "energy_curve": {
+    "hop_seconds": 0.1,
+    "values": [
+      0.853,
+      0.77,
+      0.607,
+      0.477,
+      0.376,
+      0.295,
+      0.24,
+      0.199,
+      0.174,
+      0.155,
+      0.144,
+      0.135,
+      0.119,
+      0.092,
+      0.079,
+      0.09,
+      0.09,
+      0.064,
+      0.043,
+      0.04,
+      0.033,
+      0.019,
+      0.02,
+      0.025,
+      0.02,
+      0.025,
+      0.038,
+      0.048,
+      0.069,
+      0.094,
+      0.105,
+      0.111,
+      0.115,
+      0.112,
+      0.095,
+      0.073,
+      0.077,
+      0.091,
+      0.078,
+      0.052,
+      0.041,
+      0.038,
+      0.137,
+      0.762,
+      0.505,
+      0.253,
+      0.126,
+      0.059,
+      0.58,
+      0.661,
+      0.331,
+      0.168,
+      0.097,
+      0.31,
+      0.764,
+      0.434,
+      0.223,
+      0.124,
+      0.104,
+      0.737,
+      0.566,
+      0.281,
+      0.141,
+      0.068,
+      0.461,
+      0.71,
+      0.365,
+      0.183,
+      0.092,
+      0.187,
+      0.772,
+      0.48,
+      0.245,
+      0.143,
+      0.111,
+      0.669,
+      0.628,
+      0.338,
+      0.208,
+      0.169,
+      0.401,
+      0.772,
+      0.455,
+      0.304,
+      0.269,
+      0.313,
+      0.897,
+      0.74,
+      0.345,
+      0.376,
+      0.372,
+      0.67,
+      0.866,
+      0.472,
+      0.348,
+      0.391,
+      0.45,
+      0.922,
+      0.639,
+      0.312,
+      0.373,
+      0.334,
+      0.844,
+      0.786,
+      0.39,
+      0.374,
+      0.386,
+      0.57,
+      0.901,
+      0.537,
+      0.328,
+      0.387,
+      0.395,
+      0.918,
+      0.694,
+      0.343,
+      0.39,
+      0.363,
+      0.725,
+      0.842,
+      0.428,
+      0.338,
+      0.374,
+      0.499,
+      0.906,
+      0.611,
+      0.329,
+      0.395,
+      0.36,
+      0.8,
+      0.714,
+      0.348,
+      0.397,
+      0.395,
+      0.584,
+      0.824,
+      0.477,
+      0.355,
+      0.429,
+      0.417,
+      0.876,
+      0.622,
+      0.342,
+      0.422,
+      0.405,
+      0.732,
+      0.765,
+      0.394,
+      0.372,
+      0.406,
+      0.467,
+      0.798,
+      0.444,
+      0.319,
+      0.4,
+      0.383,
+      0.76,
+      0.572,
+      0.354,
+      0.408,
+      0.399,
+      0.588,
+      0.723,
+      0.406,
+      0.358,
+      0.406,
+      0.455,
+      0.797,
+      0.541,
+      0.398,
+      0.467,
+      0.443,
+      0.184,
+      0.021,
+      0.024,
+      0.02,
+      0.029,
+      0.04,
+      0.053,
+      0.076,
+      0.098,
+      0.107,
+      0.112,
+      0.116,
+      0.11,
+      0.088,
+      0.071,
+      0.081,
+      0.091,
+      0.07,
+      0.047,
+      0.04,
+      0.036,
+      0.022,
+      0.018,
+      0.024,
+      0.023,
+      0.024,
+      0.037,
+      0.049,
+      0.073,
+      0.097,
+      0.116,
+      0.128,
+      0.138,
+      0.147,
+      0.146,
+      0.145,
+      0.157,
+      0.178,
+      0.194,
+      0.204,
+      0.222,
+      0.246,
+      0.265,
+      1.0,
+      1.0,
+      0.812,
+      0.683,
+      0.716,
+      0.664,
+      0.915,
+      0.674,
+      0.476,
+      0.575,
+      0.54,
+      0.878,
+      0.798,
+      0.447,
+      0.514,
+      0.547,
+      0.704,
+      0.932,
+      0.532,
+      0.437,
+      0.536,
+      0.55,
+      0.836,
+      0.596,
+      0.436,
+      0.547,
+      0.493,
+      0.778,
+      0.697,
+      0.449,
+      0.499,
+      0.538,
+      0.575,
+      0.852,
+      0.532,
+      0.433,
+      0.536,
+      0.497,
+      0.837,
+      0.624,
+      0.426,
+      0.545,
+      0.52,
+      0.81,
+      0.958,
+      0.533,
+      0.464,
+      0.521,
+      0.612,
+      0.996,
+      0.718,
+      0.408,
+      0.537,
+      0.483,
+      0.957,
+      0.865,
+      0.456,
+      0.507,
+      0.519,
+      0.73,
+      0.979,
+      0.604,
+      0.438,
+      0.521,
+      0.532,
+      1.0,
+      0.785,
+      0.403,
+      0.525,
+      0.486,
+      0.885,
+      0.92,
+      0.498,
+      0.487,
+      0.531,
+      0.641,
+      1.0,
+      0.679,
+      0.409,
+      0.525,
+      0.486,
+      0.997,
+      0.835,
+      0.436,
+      0.513,
+      0.507,
+      0.69,
+      0.929,
+      0.521,
+      0.475,
+      0.565,
+      0.564,
+      0.94,
+      0.69,
+      0.423,
+      0.543,
+      0.51,
+      0.859,
+      0.852,
+      0.446,
+      0.473,
+      0.539,
+      0.654,
+      0.918,
+      0.609,
+      0.459,
+      0.566,
+      0.519,
+      0.836,
+      0.625,
+      0.415,
+      0.534,
+      0.506,
+      0.697,
+      0.776,
+      0.479,
+      0.469,
+      0.535,
+      0.53,
+      0.869,
+      0.55,
+      0.427,
+      0.558,
+      0.508,
+      0.784,
+      0.687,
+      0.434,
+      0.517,
+      0.527,
+      0.748,
+      0.975,
+      0.599,
+      0.438,
+      0.536,
+      0.543,
+      1.0,
+      0.774,
+      0.412,
+      0.53,
+      0.488,
+      0.894,
+      0.917,
+      0.493,
+      0.475,
+      0.516,
+      0.641,
+      1.0,
+      0.665,
+      0.418,
+      0.536,
+      0.506,
+      0.997,
+      0.817,
+      0.435,
+      0.52,
+      0.509,
+      0.789,
+      0.961,
+      0.555,
+      0.458,
+      0.523,
+      0.585,
+      1.0,
+      0.744,
+      0.432,
+      0.545,
+      0.497,
+      0.967,
+      0.89,
+      0.513,
+      0.555,
+      0.59,
+      0.492,
+      0.528,
+      0.419,
+      0.334,
+      0.259,
+      0.205,
+      0.167,
+      0.136,
+      0.112,
+      0.108,
+      0.117,
+      0.123,
+      0.12,
+      0.112,
+      0.105,
+      0.105,
+      0.099,
+      0.076,
+      0.057,
+      0.047,
+      0.037,
+      0.026,
+      0.016,
+      0.024,
+      0.027,
+      0.022,
+      0.035,
+      0.046,
+      0.054,
+      0.071,
+      0.097,
+      0.122,
+      0.139,
+      0.139,
+      0.143,
+      0.155,
+      0.163,
+      0.169,
+      0.184,
+      0.201,
+      0.22,
+      0.238,
+      0.259,
+      0.794,
+      1.0,
+      0.933,
+      0.687,
+      0.699,
+      0.626,
+      1.0,
+      0.85,
+      0.456,
+      0.522,
+      0.502,
+      0.794,
+      0.967,
+      0.547,
+      0.463,
+      0.534,
+      0.603,
+      0.992,
+      0.726,
+      0.421,
+      0.535,
+      0.489,
+      0.951,
+      0.872,
+      0.462,
+      0.489,
+      0.51,
+      0.699,
+      0.993,
+      0.618,
+      0.439,
+      0.535,
+      0.519,
+      1.0,
+      0.775,
+      0.414,
+      0.529,
+      0.496,
+      0.847,
+      0.941,
+      0.517,
+      0.468,
+      0.518,
+      0.287,
+      0.009,
+      0.001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "energy_peaks": [
+    {
+      "time": 0.2,
+      "strength": 0.617
+    },
+    {
+      "time": 10.4,
+      "strength": 0.556
+    },
+    {
+      "time": 21.7,
+      "strength": 0.842
+    },
+    {
+      "time": 25.8,
+      "strength": 0.673
+    },
+    {
+      "time": 38.4,
+      "strength": 0.703
+    },
+    {
+      "time": 43.2,
+      "strength": 0.823
+    }
+  ],
+  "silence_regions": [
+    {
+      "start": 44.025,
+      "end": 44.977
+    }
+  ],
+  "bass_impacts": [
+    {
+      "time": 3.971,
+      "strength": 0.86
+    },
+    {
+      "time": 4.481,
+      "strength": 0.967
+    },
+    {
+      "time": 4.992,
+      "strength": 0.51
+    },
+    {
+      "time": 5.48,
+      "strength": 1.0
+    },
+    {
+      "time": 5.991,
+      "strength": 0.551
+    },
+    {
+      "time": 6.478,
+      "strength": 0.919
+    },
+    {
+      "time": 6.989,
+      "strength": 0.596
+    },
+    {
+      "time": 7.477,
+      "strength": 0.65
+    },
+    {
+      "time": 7.988,
+      "strength": 0.687
+    },
+    {
+      "time": 8.499,
+      "strength": 0.424
+    },
+    {
+      "time": 8.986,
+      "strength": 0.28
+    },
+    {
+      "time": 9.497,
+      "strength": 0.428
+    },
+    {
+      "time": 10.008,
+      "strength": 0.294
+    },
+    {
+      "time": 10.495,
+      "strength": 0.426
+    },
+    {
+      "time": 11.006,
+      "strength": 0.315
+    },
+    {
+      "time": 11.494,
+      "strength": 0.415
+    },
+    {
+      "time": 12.005,
+      "strength": 0.292
+    },
+    {
+      "time": 12.492,
+      "strength": 0.342
+    },
+    {
+      "time": 13.003,
+      "strength": 0.294
+    },
+    {
+      "time": 13.491,
+      "strength": 0.333
+    },
+    {
+      "time": 14.002,
+      "strength": 0.301
+    },
+    {
+      "time": 14.489,
+      "strength": 0.323
+    },
+    {
+      "time": 15.0,
+      "strength": 0.342
+    },
+    {
+      "time": 15.488,
+      "strength": 0.293
+    },
+    {
+      "time": 19.969,
+      "strength": 0.528
+    },
+    {
+      "time": 20.503,
+      "strength": 0.168
+    },
+    {
+      "time": 20.991,
+      "strength": 0.211
+    },
+    {
+      "time": 21.502,
+      "strength": 0.287
+    },
+    {
+      "time": 21.989,
+      "strength": 0.267
+    },
+    {
+      "time": 22.5,
+      "strength": 0.32
+    },
+    {
+      "time": 22.988,
+      "strength": 0.249
+    },
+    {
+      "time": 23.499,
+      "strength": 0.332
+    },
+    {
+      "time": 24.009,
+      "strength": 0.268
+    },
+    {
+      "time": 24.497,
+      "strength": 0.405
+    },
+    {
+      "time": 24.752,
+      "strength": 0.092
+    },
+    {
+      "time": 25.008,
+      "strength": 0.29
+    },
+    {
+      "time": 25.496,
+      "strength": 0.396
+    },
+    {
+      "time": 26.006,
+      "strength": 0.312
+    },
+    {
+      "time": 26.494,
+      "strength": 0.379
+    },
+    {
+      "time": 27.005,
+      "strength": 0.334
+    },
+    {
+      "time": 27.26,
+      "strength": 0.091
+    },
+    {
+      "time": 27.492,
+      "strength": 0.357
+    },
+    {
+      "time": 28.003,
+      "strength": 0.301
+    },
+    {
+      "time": 28.491,
+      "strength": 0.289
+    },
+    {
+      "time": 29.002,
+      "strength": 0.288
+    },
+    {
+      "time": 29.489,
+      "strength": 0.272
+    },
+    {
+      "time": 30.0,
+      "strength": 0.292
+    },
+    {
+      "time": 30.488,
+      "strength": 0.25
+    },
+    {
+      "time": 30.999,
+      "strength": 0.331
+    },
+    {
+      "time": 31.486,
+      "strength": 0.219
+    },
+    {
+      "time": 31.997,
+      "strength": 0.388
+    },
+    {
+      "time": 32.253,
+      "strength": 0.093
+    },
+    {
+      "time": 32.508,
+      "strength": 0.289
+    },
+    {
+      "time": 32.996,
+      "strength": 0.396
+    },
+    {
+      "time": 33.506,
+      "strength": 0.311
+    },
+    {
+      "time": 33.994,
+      "strength": 0.38
+    },
+    {
+      "time": 34.505,
+      "strength": 0.333
+    },
+    {
+      "time": 34.76,
+      "strength": 0.092
+    },
+    {
+      "time": 34.992,
+      "strength": 0.36
+    },
+    {
+      "time": 35.503,
+      "strength": 0.356
+    },
+    {
+      "time": 35.759,
+      "strength": 0.1
+    },
+    {
+      "time": 35.991,
+      "strength": 0.222
+    },
+    {
+      "time": 39.985,
+      "strength": 0.728
+    },
+    {
+      "time": 40.496,
+      "strength": 0.214
+    },
+    {
+      "time": 41.006,
+      "strength": 0.289
+    },
+    {
+      "time": 41.494,
+      "strength": 0.364
+    },
+    {
+      "time": 42.005,
+      "strength": 0.333
+    },
+    {
+      "time": 42.26,
+      "strength": 0.091
+    },
+    {
+      "time": 42.493,
+      "strength": 0.359
+    },
+    {
+      "time": 43.003,
+      "strength": 0.357
+    },
+    {
+      "time": 43.259,
+      "strength": 0.096
+    },
+    {
+      "time": 43.491,
+      "strength": 0.333
+    }
+  ],
+  "high_frequency_accents": [
+    {
+      "time": 4.226,
+      "strength": 0.864
+    },
+    {
+      "time": 4.737,
+      "strength": 0.94
+    },
+    {
+      "time": 5.224,
+      "strength": 0.824
+    },
+    {
+      "time": 5.735,
+      "strength": 1.0
+    },
+    {
+      "time": 6.223,
+      "strength": 0.604
+    },
+    {
+      "time": 8.243,
+      "strength": 0.705
+    },
+    {
+      "time": 8.499,
+      "strength": 0.726
+    },
+    {
+      "time": 8.731,
+      "strength": 0.493
+    },
+    {
+      "time": 9.242,
+      "strength": 0.776
+    },
+    {
+      "time": 9.497,
+      "strength": 0.691
+    },
+    {
+      "time": 10.24,
+      "strength": 0.797
+    },
+    {
+      "time": 10.495,
+      "strength": 0.871
+    },
+    {
+      "time": 10.751,
+      "strength": 0.445
+    },
+    {
+      "time": 11.238,
+      "strength": 0.785
+    },
+    {
+      "time": 11.494,
+      "strength": 0.842
+    },
+    {
+      "time": 11.749,
+      "strength": 0.514
+    },
+    {
+      "time": 12.237,
+      "strength": 0.832
+    },
+    {
+      "time": 12.492,
+      "strength": 0.923
+    },
+    {
+      "time": 12.748,
+      "strength": 0.579
+    },
+    {
+      "time": 13.235,
+      "strength": 0.813
+    },
+    {
+      "time": 13.491,
+      "strength": 0.999
+    },
+    {
+      "time": 13.746,
+      "strength": 0.62
+    },
+    {
+      "time": 14.234,
+      "strength": 0.799
+    },
+    {
+      "time": 14.489,
+      "strength": 0.995
+    },
+    {
+      "time": 20.48,
+      "strength": 0.52
+    },
+    {
+      "time": 20.735,
+      "strength": 0.47
+    },
+    {
+      "time": 21.246,
+      "strength": 0.532
+    },
+    {
+      "time": 21.478,
+      "strength": 0.616
+    },
+    {
+      "time": 22.245,
+      "strength": 0.55
+    },
+    {
+      "time": 22.5,
+      "strength": 0.568
+    },
+    {
+      "time": 23.243,
+      "strength": 0.619
+    },
+    {
+      "time": 23.499,
+      "strength": 0.624
+    },
+    {
+      "time": 24.242,
+      "strength": 0.605
+    },
+    {
+      "time": 24.497,
+      "strength": 0.688
+    },
+    {
+      "time": 25.24,
+      "strength": 0.577
+    },
+    {
+      "time": 25.496,
+      "strength": 0.732
+    },
+    {
+      "time": 26.239,
+      "strength": 0.451
+    },
+    {
+      "time": 26.494,
+      "strength": 0.73
+    },
+    {
+      "time": 26.749,
+      "strength": 0.491
+    },
+    {
+      "time": 27.237,
+      "strength": 0.49
+    },
+    {
+      "time": 27.492,
+      "strength": 0.813
+    },
+    {
+      "time": 27.748,
+      "strength": 0.46
+    },
+    {
+      "time": 28.491,
+      "strength": 0.872
+    },
+    {
+      "time": 28.746,
+      "strength": 0.507
+    },
+    {
+      "time": 29.234,
+      "strength": 0.456
+    },
+    {
+      "time": 29.489,
+      "strength": 0.846
+    },
+    {
+      "time": 29.745,
+      "strength": 0.538
+    },
+    {
+      "time": 30.488,
+      "strength": 0.924
+    },
+    {
+      "time": 30.743,
+      "strength": 0.527
+    },
+    {
+      "time": 31.486,
+      "strength": 0.985
+    },
+    {
+      "time": 31.742,
+      "strength": 0.565
+    },
+    {
+      "time": 32.485,
+      "strength": 0.826
+    },
+    {
+      "time": 32.74,
+      "strength": 0.549
+    },
+    {
+      "time": 33.483,
+      "strength": 0.858
+    },
+    {
+      "time": 33.739,
+      "strength": 0.521
+    },
+    {
+      "time": 34.249,
+      "strength": 0.466
+    },
+    {
+      "time": 34.482,
+      "strength": 0.69
+    },
+    {
+      "time": 40.496,
+      "strength": 0.612
+    },
+    {
+      "time": 41.494,
+      "strength": 0.757
+    },
+    {
+      "time": 41.749,
+      "strength": 0.454
+    },
+    {
+      "time": 42.237,
+      "strength": 0.513
+    },
+    {
+      "time": 42.493,
+      "strength": 0.827
+    },
+    {
+      "time": 42.748,
+      "strength": 0.456
+    },
+    {
+      "time": 43.236,
+      "strength": 0.543
+    },
+    {
+      "time": 43.491,
+      "strength": 0.847
+    },
+    {
+      "time": 43.746,
+      "strength": 0.536
+    }
+  ],
+  "risers": [
+    {
+      "start": 19.4,
+      "end": 21.4
+    },
+    {
+      "start": 40.9,
+      "end": 42.9
+    }
+  ],
+  "sections": [
+    {
+      "start": 0.0,
+      "end": 4.001,
+      "energy": 0.159,
+      "trend": -0.67,
+      "label": "intro",
+      "label_confidence": "heuristic"
+    },
+    {
+      "start": 4.001,
+      "end": 16.004,
+      "energy": 0.456,
+      "trend": 0.373,
+      "label": "build",
+      "label_confidence": "heuristic"
+    },
+    {
+      "start": 16.004,
+      "end": 20.005,
+      "energy": 0.192,
+      "trend": -0.533,
+      "label": "breakdown",
+      "label_confidence": "heuristic"
+    },
+    {
+      "start": 20.005,
+      "end": 36.51,
+      "energy": 0.587,
+      "trend": 0.444,
+      "label": "drop/peak",
+      "label_confidence": "heuristic"
+    },
+    {
+      "start": 36.51,
+      "end": 45.0,
+      "energy": 0.41,
+      "trend": -0.06,
+      "label": "outro",
+      "label_confidence": "heuristic"
+    }
+  ],
+  "spectral": {
+    "band_energy_ratio": {
+      "sub_bass_20_60": 0.1879,
+      "bass_60_250": 0.7252,
+      "low_mid_250_2k": 0.0788,
+      "high_mid_2k_6k": 0.0069,
+      "air_6k_plus": 0.0009
+    },
+    "spectral_centroid_hz": 1022.8,
+    "spectral_rolloff_hz": 1934.1,
+    "zero_crossing_rate": 0.031,
+    "peak_dbfs": -3.32,
+    "mean_rms_dbfs": -21.05
+  },
+  "speech_segments": [
+    {
+      "start": 0.14,
+      "end": 3.418,
+      "text": "Meet Claude Fable five point two, Anthropic's newest frontier model.",
+      "words": [
+        {
+          "word": "Meet",
+          "start": 0.14,
+          "end": 0.253
+        },
+        {
+          "word": "Claude",
+          "start": 0.264,
+          "end": 0.567
+        },
+        {
+          "word": "Fable",
+          "start": 0.578,
+          "end": 0.871
+        },
+        {
+          "word": "five",
+          "start": 0.881,
+          "end": 1.185
+        },
+        {
+          "word": "point",
+          "start": 1.195,
+          "end": 1.466
+        },
+        {
+          "word": "two",
+          "start": 1.477,
+          "end": 1.759
+        },
+        {
+          "word": "Anthropic's",
+          "start": 1.802,
+          "end": 2.322
+        },
+        {
+          "word": "newest",
+          "start": 2.333,
+          "end": 2.668
+        },
+        {
+          "word": "frontier",
+          "start": 2.679,
+          "end": 3.058
+        },
+        {
+          "word": "model",
+          "start": 3.069,
+          "end": 3.383
+        }
+      ]
+    },
+    {
+      "start": 4.06,
+      "end": 7.403,
+      "text": "One million context, one hundred twenty-eight K output, thirty percent faster.",
+      "words": [
+        {
+          "word": "One",
+          "start": 4.06,
+          "end": 4.178
+        },
+        {
+          "word": "million",
+          "start": 4.187,
+          "end": 4.417
+        },
+        {
+          "word": "context",
+          "start": 4.426,
+          "end": 4.921
+        },
+        {
+          "word": "one",
+          "start": 4.983,
+          "end": 5.107
+        },
+        {
+          "word": "hundred",
+          "start": 5.116,
+          "end": 5.408
+        },
+        {
+          "word": "twenty-eight",
+          "start": 5.417,
+          "end": 5.806
+        },
+        {
+          "word": "K",
+          "start": 5.815,
+          "end": 6.009
+        },
+        {
+          "word": "output",
+          "start": 6.018,
+          "end": 6.398
+        },
+        {
+          "word": "thirty",
+          "start": 6.487,
+          "end": 6.699
+        },
+        {
+          "word": "percent",
+          "start": 6.708,
+          "end": 6.991
+        },
+        {
+          "word": "faster",
+          "start": 7.0,
+          "end": 7.403
+        }
+      ]
+    },
+    {
+      "start": 8.06,
+      "end": 11.409,
+      "text": "In real testing, it even built a working operating system from scratch.",
+      "words": [
+        {
+          "word": "In",
+          "start": 8.06,
+          "end": 8.179
+        },
+        {
+          "word": "real",
+          "start": 8.191,
+          "end": 8.377
+        },
+        {
+          "word": "testing",
+          "start": 8.389,
+          "end": 8.867
+        },
+        {
+          "word": "it",
+          "start": 8.902,
+          "end": 8.984
+        },
+        {
+          "word": "even",
+          "start": 8.996,
+          "end": 9.206
+        },
+        {
+          "word": "built",
+          "start": 9.218,
+          "end": 9.451
+        },
+        {
+          "word": "a",
+          "start": 9.463,
+          "end": 9.521
+        },
+        {
+          "word": "working",
+          "start": 9.521,
+          "end": 9.894
+        },
+        {
+          "word": "operating",
+          "start": 9.906,
+          "end": 10.35
+        },
+        {
+          "word": "system",
+          "start": 10.361,
+          "end": 10.723
+        },
+        {
+          "word": "from",
+          "start": 10.735,
+          "end": 10.91
+        },
+        {
+          "word": "scratch",
+          "start": 10.921,
+          "end": 11.388
+        }
+      ]
+    },
+    {
+      "start": 12.06,
+      "end": 15.403,
+      "text": "Eight dollars input, with Fast Mode up to two point five times quicker.",
+      "words": [
+        {
+          "word": "Eight",
+          "start": 12.06,
+          "end": 12.163
+        },
+        {
+          "word": "dollars",
+          "start": 12.174,
+          "end": 12.511
+        },
+        {
+          "word": "input",
+          "start": 12.522,
+          "end": 12.912
+        },
+        {
+          "word": "with",
+          "start": 12.975,
+          "end": 13.123
+        },
+        {
+          "word": "Fast",
+          "start": 13.133,
+          "end": 13.481
+        },
+        {
+          "word": "Mode",
+          "start": 13.492,
+          "end": 13.713
+        },
+        {
+          "word": "up",
+          "start": 13.724,
+          "end": 13.808
+        },
+        {
+          "word": "to",
+          "start": 13.819,
+          "end": 13.893
+        },
+        {
+          "word": "two",
+          "start": 13.903,
+          "end": 14.103
+        },
+        {
+          "word": "point",
+          "start": 14.114,
+          "end": 14.462
+        },
+        {
+          "word": "five",
+          "start": 14.473,
+          "end": 14.789
+        },
+        {
+          "word": "times",
+          "start": 14.799,
+          "end": 15.063
+        },
+        {
+          "word": "quicker",
+          "start": 15.074,
+          "end": 15.39
+        }
+      ]
+    },
+    {
+      "start": 16.06,
+      "end": 18.754,
+      "text": "Beyond code, it designed three working circuit boards.",
+      "words": [
+        {
+          "word": "Beyond",
+          "start": 16.06,
+          "end": 16.396
+        },
+        {
+          "word": "code",
+          "start": 16.408,
+          "end": 16.753
+        },
+        {
+          "word": "it",
+          "start": 16.8,
+          "end": 16.872
+        },
+        {
+          "word": "designed",
+          "start": 16.884,
+          "end": 17.277
+        },
+        {
+          "word": "three",
+          "start": 17.289,
+          "end": 17.598
+        },
+        {
+          "word": "working",
+          "start": 17.61,
+          "end": 17.979
+        },
+        {
+          "word": "circuit",
+          "start": 17.991,
+          "end": 18.324
+        },
+        {
+          "word": "boards",
+          "start": 18.336,
+          "end": 18.753
+        }
+      ]
+    },
+    {
+      "start": 20.06,
+      "end": 23.302,
+      "text": "Robotics jumped to sixty-four point nine on RoboDojo Sim.",
+      "words": [
+        {
+          "word": "Robotics",
+          "start": 20.06,
+          "end": 20.484
+        },
+        {
+          "word": "jumped",
+          "start": 20.496,
+          "end": 20.734
+        },
+        {
+          "word": "to",
+          "start": 20.746,
+          "end": 20.806
+        },
+        {
+          "word": "sixty-four",
+          "start": 20.818,
+          "end": 21.473
+        },
+        {
+          "word": "point",
+          "start": 21.484,
+          "end": 21.818
+        },
+        {
+          "word": "nine",
+          "start": 21.83,
+          "end": 22.175
+        },
+        {
+          "word": "on",
+          "start": 22.187,
+          "end": 22.342
+        },
+        {
+          "word": "RoboDojo",
+          "start": 22.354,
+          "end": 22.937
+        },
+        {
+          "word": "Sim",
+          "start": 22.949,
+          "end": 23.27
+        }
+      ]
+    },
+    {
+      "start": 24.06,
+      "end": 27.408,
+      "text": "It solved two open black-hole problems and formalized Fermat's Last Theorem.",
+      "words": [
+        {
+          "word": "It",
+          "start": 24.06,
+          "end": 24.1
+        },
+        {
+          "word": "solved",
+          "start": 24.107,
+          "end": 24.393
+        },
+        {
+          "word": "two",
+          "start": 24.404,
+          "end": 24.585
+        },
+        {
+          "word": "open",
+          "start": 24.595,
+          "end": 24.818
+        },
+        {
+          "word": "black-hole",
+          "start": 24.829,
+          "end": 25.233
+        },
+        {
+          "word": "problems",
+          "start": 25.243,
+          "end": 25.679
+        },
+        {
+          "word": "and",
+          "start": 25.689,
+          "end": 25.785
+        },
+        {
+          "word": "formalized",
+          "start": 25.796,
+          "end": 26.305
+        },
+        {
+          "word": "Fermat's",
+          "start": 26.316,
+          "end": 26.773
+        },
+        {
+          "word": "Last",
+          "start": 26.784,
+          "end": 27.038
+        },
+        {
+          "word": "Theorem",
+          "start": 27.049,
+          "end": 27.389
+        }
+      ]
+    },
+    {
+      "start": 28.06,
+      "end": 31.413,
+      "text": "Hardware, physics, proofs, and robotics, verified in thirty hours.",
+      "words": [
+        {
+          "word": "Hardware",
+          "start": 28.06,
+          "end": 28.432
+        },
+        {
+          "word": "physics",
+          "start": 28.512,
+          "end": 28.954
+        },
+        {
+          "word": "proofs",
+          "start": 29.014,
+          "end": 29.345
+        },
+        {
+          "word": "and",
+          "start": 29.385,
+          "end": 29.525
+        },
+        {
+          "word": "robotics",
+          "start": 29.535,
+          "end": 30.027
+        },
+        {
+          "word": "verified",
+          "start": 30.077,
+          "end": 30.578
+        },
+        {
+          "word": "in",
+          "start": 30.588,
+          "end": 30.688
+        },
+        {
+          "word": "thirty",
+          "start": 30.698,
+          "end": 31.009
+        },
+        {
+          "word": "hours",
+          "start": 31.019,
+          "end": 31.4
+        }
+      ]
+    },
+    {
+      "start": 32.06,
+      "end": 35.53,
+      "text": "Sixty-nine point nine on Frontier S W E, eighty-nine point three on O S World.",
+      "words": [
+        {
+          "word": "Sixty-nine",
+          "start": 32.06,
+          "end": 32.435
+        },
+        {
+          "word": "point",
+          "start": 32.442,
+          "end": 32.665
+        },
+        {
+          "word": "nine",
+          "start": 32.673,
+          "end": 32.895
+        },
+        {
+          "word": "on",
+          "start": 32.903,
+          "end": 32.988
+        },
+        {
+          "word": "Frontier",
+          "start": 32.995,
+          "end": 33.341
+        },
+        {
+          "word": "S",
+          "start": 33.349,
+          "end": 33.471
+        },
+        {
+          "word": "W",
+          "start": 33.479,
+          "end": 33.733
+        },
+        {
+          "word": "E",
+          "start": 33.794,
+          "end": 33.94
+        },
+        {
+          "word": "eighty-nine",
+          "start": 34.048,
+          "end": 34.347
+        },
+        {
+          "word": "point",
+          "start": 34.37,
+          "end": 34.616
+        },
+        {
+          "word": "three",
+          "start": 34.624,
+          "end": 34.9
+        },
+        {
+          "word": "on",
+          "start": 34.923,
+          "end": 35.038
+        },
+        {
+          "word": "O",
+          "start": 35.046,
+          "end": 35.123
+        },
+        {
+          "word": "S",
+          "start": 35.13,
+          "end": 35.246
+        },
+        {
+          "word": "World",
+          "start": 35.253,
+          "end": 35.514
+        }
+      ]
+    },
+    {
+      "start": 36.06,
+      "end": 39.412,
+      "text": "Live across Claude API, Bedrock, Google Cloud, and Foundry.",
+      "words": [
+        {
+          "word": "Live",
+          "start": 36.06,
+          "end": 36.18
+        },
+        {
+          "word": "across",
+          "start": 36.19,
+          "end": 36.521
+        },
+        {
+          "word": "Claude",
+          "start": 36.531,
+          "end": 36.882
+        },
+        {
+          "word": "API",
+          "start": 36.923,
+          "end": 37.418
+        },
+        {
+          "word": "Bedrock",
+          "start": 37.614,
+          "end": 38.089
+        },
+        {
+          "word": "Google",
+          "start": 38.161,
+          "end": 38.429
+        },
+        {
+          "word": "Cloud",
+          "start": 38.439,
+          "end": 38.78
+        },
+        {
+          "word": "and",
+          "start": 38.852,
+          "end": 38.955
+        },
+        {
+          "word": "Foundry",
+          "start": 38.966,
+          "end": 39.389
+        }
+      ]
+    },
+    {
+      "start": 40.06,
+      "end": 43.254,
+      "text": "Longer runs. Zero compromise. Tayjax.",
+      "words": [
+        {
+          "word": "Longer",
+          "start": 40.06,
+          "end": 40.323
+        },
+        {
+          "word": "runs",
+          "start": 40.335,
+          "end": 40.763
+        },
+        {
+          "word": "Zero",
+          "start": 41.106,
+          "end": 41.511
+        },
+        {
+          "word": "compromise",
+          "start": 41.523,
+          "end": 42.213
+        },
+        {
+          "word": "Tayjax",
+          "start": 42.558,
+          "end": 43.254
+        }
+      ]
+    }
+  ],
+  "speech": {
+    "engine": "edge-tts (en-US-BrianNeural)",
+    "transcript_available": true,
+    "voice": "en-US-BrianNeural",
+    "word_count": 112,
+    "note": "Synthesized scene-locked narration via Edge neural TTS with sample-accurate WordBoundary timestamps."
+  },
+  "warnings": [
+    "Beat grid regularized from a steady-tempo fit (extrapolated over the whole file). Verify if the track has tempo changes.",
+    "No ASR engine available: speech_segments empty. Heuristic candidates in speech.speech_candidates are unreliable."
+  ],
+  "recommended_visual_events": [
+    {
+      "time": 2.0,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 3.8,
+      "type": "transformation",
+      "strength": 0.65,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 4.4,
+      "type": "transformation",
+      "strength": 0.609,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 5.48,
+      "type": "camera_impact",
+      "strength": 1.0,
+      "reason": "bass impact"
+    },
+    {
+      "time": 5.991,
+      "type": "camera_impact",
+      "strength": 0.551,
+      "reason": "bass impact"
+    },
+    {
+      "time": 6.478,
+      "type": "camera_impact",
+      "strength": 0.919,
+      "reason": "bass impact"
+    },
+    {
+      "time": 6.989,
+      "type": "camera_impact",
+      "strength": 0.596,
+      "reason": "bass impact"
+    },
+    {
+      "time": 7.477,
+      "type": "camera_impact",
+      "strength": 0.65,
+      "reason": "bass impact"
+    },
+    {
+      "time": 8.2,
+      "type": "transformation",
+      "strength": 0.402,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 8.7,
+      "type": "transformation",
+      "strength": 0.411,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 10.002,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 10.495,
+      "type": "micro_accent",
+      "strength": 0.871,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 11.494,
+      "type": "micro_accent",
+      "strength": 0.842,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 12.003,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 12.492,
+      "type": "micro_accent",
+      "strength": 0.923,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 13.491,
+      "type": "micro_accent",
+      "strength": 0.999,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 14.003,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 14.489,
+      "type": "micro_accent",
+      "strength": 0.995,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 16.004,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 18.005,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 19.005,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 19.4,
+      "type": "anticipation_build",
+      "end": 21.4,
+      "strength": 0.7,
+      "reason": "riser: rising centroid + energy"
+    },
+    {
+      "time": 20.005,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 21.1,
+      "type": "transformation",
+      "strength": 0.854,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 21.6,
+      "type": "transformation",
+      "strength": 0.711,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 22.006,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 24.006,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 25.4,
+      "type": "transformation",
+      "strength": 0.426,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 25.9,
+      "type": "transformation",
+      "strength": 0.372,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 27.492,
+      "type": "micro_accent",
+      "strength": 0.813,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 28.007,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 28.491,
+      "type": "micro_accent",
+      "strength": 0.872,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 29.489,
+      "type": "micro_accent",
+      "strength": 0.846,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 30.008,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 30.488,
+      "type": "micro_accent",
+      "strength": 0.924,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 31.486,
+      "type": "micro_accent",
+      "strength": 0.985,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 32.009,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 32.485,
+      "type": "micro_accent",
+      "strength": 0.826,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 33.483,
+      "type": "micro_accent",
+      "strength": 0.858,
+      "reason": "high-frequency accent (use for small UI/glint only)"
+    },
+    {
+      "time": 34.0,
+      "type": "transformation",
+      "strength": 0.425,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 36.01,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 38.01,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 39.01,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 39.985,
+      "type": "camera_impact",
+      "strength": 0.728,
+      "reason": "bass impact"
+    },
+    {
+      "time": 40.9,
+      "type": "anticipation_build",
+      "end": 42.9,
+      "strength": 0.7,
+      "reason": "riser: rising centroid + energy"
+    },
+    {
+      "time": 42.011,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    },
+    {
+      "time": 42.6,
+      "type": "transformation",
+      "strength": 0.857,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 43.1,
+      "type": "transformation",
+      "strength": 0.799,
+      "reason": "energy jump (drop/section change)"
+    },
+    {
+      "time": 44.012,
+      "type": "text_reveal",
+      "strength": 0.8,
+      "reason": "downbeat / strong accent"
+    }
+  ],
+  "voice_energy": {
+    "hop_seconds": 0.05,
+    "values": [
+      0.0,
+      0.0,
+      0.002,
+      0.822,
+      0.811,
+      0.2,
+      0.347,
+      0.129,
+      0.855,
+      0.942,
+      0.904,
+      0.367,
+      0.052,
+      0.032,
+      0.843,
+      0.684,
+      0.391,
+      0.668,
+      0.136,
+      0.031,
+      0.624,
+      0.79,
+      0.679,
+      0.501,
+      0.016,
+      0.156,
+      0.333,
+      0.875,
+      0.793,
+      0.143,
+      0.113,
+      0.112,
+      0.906,
+      0.771,
+      0.632,
+      0.297,
+      0.016,
+      0.235,
+      0.821,
+      0.3,
+      0.07,
+      0.657,
+      0.795,
+      0.121,
+      0.654,
+      0.159,
+      0.166,
+      0.178,
+      0.715,
+      1.0,
+      0.962,
+      0.929,
+      0.646,
+      0.226,
+      0.052,
+      0.159,
+      0.706,
+      0.496,
+      0.152,
+      0.259,
+      0.629,
+      0.627,
+      0.5,
+      0.532,
+      0.529,
+      0.294,
+      0.258,
+      0.124,
+      0.033,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      1.0,
+      0.83,
+      0.805,
+      0.916,
+      0.867,
+      0.879,
+      0.674,
+      0.168,
+      0.201,
+      0.765,
+      0.552,
+      0.115,
+      0.722,
+      0.632,
+      0.081,
+      0.142,
+      0.044,
+      0.014,
+      0.138,
+      0.836,
+      0.744,
+      0.425,
+      0.67,
+      0.66,
+      0.414,
+      0.763,
+      0.138,
+      0.135,
+      0.114,
+      0.701,
+      0.665,
+      0.239,
+      0.883,
+      0.615,
+      0.049,
+      0.12,
+      0.437,
+      0.873,
+      0.466,
+      0.036,
+      0.747,
+      0.568,
+      0.024,
+      0.196,
+      1.0,
+      0.409,
+      0.01,
+      0.003,
+      0.009,
+      0.022,
+      0.86,
+      0.55,
+      0.345,
+      0.105,
+      0.566,
+      0.228,
+      0.663,
+      0.397,
+      0.032,
+      0.417,
+      0.68,
+      0.513,
+      0.208,
+      0.13,
+      0.235,
+      0.124,
+      0.011,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.487,
+      1.0,
+      0.971,
+      0.994,
+      1.0,
+      0.92,
+      0.748,
+      0.064,
+      0.079,
+      0.611,
+      0.677,
+      0.216,
+      0.199,
+      0.127,
+      0.869,
+      0.674,
+      0.389,
+      0.182,
+      0.592,
+      0.678,
+      0.677,
+      0.461,
+      0.867,
+      0.735,
+      0.235,
+      0.865,
+      0.982,
+      0.447,
+      0.07,
+      0.769,
+      0.445,
+      0.493,
+      1.0,
+      0.568,
+      0.093,
+      0.729,
+      0.398,
+      0.06,
+      0.579,
+      0.791,
+      0.102,
+      0.685,
+      0.87,
+      0.681,
+      0.497,
+      0.577,
+      0.437,
+      0.18,
+      0.173,
+      0.417,
+      0.261,
+      0.126,
+      0.432,
+      0.519,
+      0.291,
+      0.057,
+      0.481,
+      0.514,
+      0.219,
+      0.177,
+      0.089,
+      0.736,
+      0.494,
+      0.37,
+      0.116,
+      0.201,
+      0.131,
+      0.015,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.433,
+      0.865,
+      0.391,
+      0.11,
+      0.807,
+      0.763,
+      0.749,
+      0.883,
+      0.624,
+      0.223,
+      0.128,
+      0.789,
+      0.771,
+      0.071,
+      0.446,
+      0.603,
+      0.248,
+      0.011,
+      0.003,
+      0.112,
+      0.72,
+      0.526,
+      0.06,
+      0.026,
+      0.647,
+      0.685,
+      0.616,
+      0.257,
+      0.197,
+      0.342,
+      0.97,
+      0.87,
+      0.916,
+      0.65,
+      0.586,
+      0.105,
+      0.094,
+      0.453,
+      0.089,
+      0.177,
+      0.782,
+      0.501,
+      0.005,
+      0.169,
+      0.642,
+      0.881,
+      0.751,
+      0.261,
+      0.014,
+      0.024,
+      0.041,
+      0.739,
+      0.68,
+      0.652,
+      0.442,
+      0.039,
+      0.103,
+      0.559,
+      0.711,
+      0.645,
+      0.314,
+      0.098,
+      0.368,
+      0.503,
+      0.246,
+      0.269,
+      0.13,
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.42,
+      0.867,
+      0.652,
+      0.923,
+      0.833,
+      0.814,
+      0.553,
+      0.093,
+      0.202,
+      0.412,
+      0.996,
+      0.898,
+      0.979,
+      0.609,
+      0.285,
+      0.043,
+      0.34,
+      0.069,
+      0.573,
+      0.49,
+      0.237,
+      0.75,
+      0.694,
+      0.702,
+      0.402,
+      0.052,
+      0.044,
+      0.551,
+      0.838,
+      0.922,
+      0.756,
+      0.628,
+      0.285,
+      0.413,
+      0.965,
+      0.743,
+      0.154,
+      0.462,
+      0.553,
+      0.335,
+      0.192,
+      0.548,
+      0.834,
+      0.234,
+      0.413,
+      0.21,
+      0.017,
+      0.198,
+      0.334,
+      0.352,
+      0.148,
+      0.044,
+      0.149,
+      0.13,
+      0.008,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.471,
+      1.0,
+      0.263,
+      0.679,
+      0.867,
+      0.752,
+      0.541,
+      0.283,
+      0.129,
+      0.145,
+      0.245,
+      0.708,
+      0.638,
+      0.248,
+      0.082,
+      0.548,
+      0.29,
+      0.254,
+      0.243,
+      0.724,
+      0.058,
+      0.164,
+      0.467,
+      0.728,
+      0.361,
+      0.053,
+      0.881,
+      1.0,
+      0.553,
+      0.027,
+      0.171,
+      0.528,
+      0.991,
+      0.752,
+      0.339,
+      0.068,
+      0.382,
+      0.828,
+      0.805,
+      0.767,
+      0.784,
+      0.728,
+      0.341,
+      0.158,
+      0.661,
+      0.787,
+      0.603,
+      0.678,
+      0.985,
+      0.575,
+      0.663,
+      0.829,
+      0.273,
+      1.0,
+      0.957,
+      0.286,
+      0.534,
+      0.734,
+      0.279,
+      0.182,
+      0.205,
+      0.319,
+      0.295,
+      0.17,
+      0.104,
+      0.002,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.456,
+      0.315,
+      0.315,
+      0.518,
+      1.0,
+      0.548,
+      0.034,
+      0.034,
+      0.171,
+      0.601,
+      1.0,
+      1.0,
+      1.0,
+      0.308,
+      0.747,
+      0.767,
+      0.487,
+      0.707,
+      0.857,
+      0.633,
+      0.162,
+      0.318,
+      1.0,
+      0.884,
+      0.104,
+      0.192,
+      0.675,
+      0.897,
+      0.61,
+      0.506,
+      0.694,
+      0.661,
+      0.269,
+      0.14,
+      0.269,
+      0.399,
+      0.068,
+      0.109,
+      1.0,
+      0.762,
+      0.8,
+      0.754,
+      0.807,
+      0.682,
+      0.39,
+      0.072,
+      0.041,
+      0.665,
+      0.686,
+      0.642,
+      0.651,
+      0.786,
+      0.786,
+      0.545,
+      0.218,
+      0.117,
+      0.627,
+      0.705,
+      0.327,
+      0.223,
+      0.083,
+      0.731,
+      0.691,
+      0.63,
+      0.453,
+      0.255,
+      0.135,
+      0.008,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.077,
+      0.929,
+      0.643,
+      0.353,
+      0.917,
+      0.593,
+      0.676,
+      0.324,
+      0.01,
+      0.009,
+      0.023,
+      0.657,
+      0.724,
+      0.291,
+      0.706,
+      0.062,
+      0.176,
+      0.176,
+      0.029,
+      0.002,
+      0.09,
+      0.495,
+      0.952,
+      0.73,
+      0.134,
+      0.161,
+      0.151,
+      0.013,
+      0.632,
+      0.941,
+      0.694,
+      0.893,
+      0.256,
+      0.925,
+      0.761,
+      0.542,
+      0.457,
+      0.11,
+      0.185,
+      0.155,
+      0.04,
+      0.174,
+      0.618,
+      0.952,
+      0.744,
+      0.648,
+      0.13,
+      0.263,
+      0.85,
+      0.733,
+      0.647,
+      0.511,
+      0.67,
+      0.548,
+      0.055,
+      0.181,
+      0.948,
+      0.871,
+      0.696,
+      0.508,
+      0.485,
+      0.553,
+      0.437,
+      0.342,
+      0.274,
+      0.133,
+      0.147,
+      0.019,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.101,
+      0.209,
+      0.678,
+      0.149,
+      0.398,
+      0.688,
+      0.768,
+      0.691,
+      0.204,
+      0.26,
+      1.0,
+      0.569,
+      0.101,
+      0.693,
+      0.782,
+      0.644,
+      0.575,
+      0.302,
+      0.906,
+      0.434,
+      0.178,
+      0.768,
+      0.512,
+      0.16,
+      0.811,
+      0.736,
+      0.445,
+      0.595,
+      0.219,
+      0.607,
+      0.63,
+      0.66,
+      0.72,
+      0.836,
+      0.105,
+      0.389,
+      0.762,
+      0.506,
+      0.083,
+      0.004,
+      0.633,
+      0.776,
+      0.722,
+      0.754,
+      0.704,
+      0.646,
+      0.375,
+      0.134,
+      0.755,
+      0.832,
+      0.428,
+      0.019,
+      0.045,
+      0.806,
+      0.882,
+      0.732,
+      0.407,
+      0.02,
+      0.584,
+      0.757,
+      0.507,
+      0.971,
+      0.567,
+      0.495,
+      0.134,
+      0.429,
+      0.575,
+      0.345,
+      0.165,
+      0.044,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.325,
+      0.886,
+      0.715,
+      0.541,
+      0.482,
+      0.218,
+      0.439,
+      1.0,
+      0.603,
+      0.228,
+      0.139,
+      0.277,
+      0.319,
+      0.953,
+      0.861,
+      0.761,
+      0.253,
+      0.025,
+      0.577,
+      0.952,
+      0.499,
+      0.164,
+      0.754,
+      0.919,
+      0.808,
+      0.716,
+      0.554,
+      0.401,
+      0.177,
+      0.005,
+      0.0,
+      0.0,
+      0.514,
+      0.947,
+      0.595,
+      0.238,
+      0.858,
+      0.741,
+      0.665,
+      0.197,
+      0.035,
+      0.006,
+      0.003,
+      0.006,
+      0.881,
+      0.759,
+      0.54,
+      0.818,
+      0.078,
+      0.274,
+      0.323,
+      0.818,
+      0.795,
+      0.787,
+      0.465,
+      0.169,
+      0.007,
+      0.411,
+      0.668,
+      0.162,
+      0.052,
+      0.724,
+      0.749,
+      0.479,
+      0.209,
+      0.196,
+      0.094,
+      0.021,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.175,
+      0.846,
+      0.994,
+      0.813,
+      0.509,
+      0.885,
+      0.492,
+      0.827,
+      0.741,
+      0.543,
+      0.45,
+      0.205,
+      0.187,
+      0.115,
+      0.02,
+      0.001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.03,
+      0.228,
+      0.679,
+      1.0,
+      0.908,
+      0.901,
+      0.682,
+      0.154,
+      0.294,
+      0.872,
+      0.611,
+      0.133,
+      0.637,
+      0.369,
+      0.499,
+      0.375,
+      0.423,
+      0.343,
+      0.149,
+      0.109,
+      0.009,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.038,
+      0.105,
+      0.921,
+      0.836,
+      0.342,
+      0.411,
+      0.78,
+      0.509,
+      0.281,
+      0.105,
+      0.155,
+      0.107,
+      0.018,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "title": "Claude Fable 5.2 - TEJAX White Editorial Reel",
+    "subject": "Claude Fable 5.2",
+    "brand": "TEJAX",
+    "creator": "TEJAX",
+    "theme": "light",
+    "showCaptions": true,
+    "colorGrade": "natural",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "durationSeconds": 45.0,
+    "audioFile": "audio/fable_voiceover.mp3",
+    "safeArea": {
+      "top": 250,
+      "bottom": 380,
+      "left": 72,
+      "right": 130
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "type": "hook",
+      "start": 0.0,
+      "duration": 4.0,
+      "kicker": "ANTHROPIC · NOV 9, 2026",
+      "lines": ["CLAUDE", "FABLE 5.2"],
+      "exitStyle": "scale-down",
+      "revealAt": 0.5,
+      "notes": "Crisp white editorial kinetic hook",
+      "transitionOut": {"type": "zoom-blur-swap", "duration": 0.5}
+    },
+    {
+      "id": "s02_bento_specs",
+      "type": "bento",
+      "start": 3.5,
+      "duration": 4.5,
+      "kicker": "ARCHITECTURE · claude-fable-5-2",
+      "headline": "BUILT FOR\nHARD WORK",
+      "marquee": "1M CONTEXT · 128K OUTPUT · 30% FASTER · ADAPTIVE THINKING",
+      "exitStyle": "slide-up",
+      "cards": [
+        {"tag": "01 / CONTEXT", "value": "1M", "numericValue": 1, "suffix": "M", "title": "TOKEN WINDOW", "sub": "DEFAULT & MAX", "accent": true, "syncKeywords": ["million", "context"]},
+        {"tag": "02 / OUTPUT", "value": "128K", "numericValue": 128, "suffix": "K", "title": "MAX TOKENS", "sub": "SYNCHRONOUS API", "syncKeywords": ["twenty-eight", "hundred", "output"]},
+        {"tag": "03 / SPEED", "value": "+30%", "numericValue": 30, "prefix": "+", "suffix": "%", "title": "FASTER GEN", "sub": "VS FABLE 5.1", "syncKeywords": ["thirty", "percent", "faster"]},
+        {"tag": "04 / EFFORT", "value": "HIGH", "title": "THINKING", "sub": "ALWAYS ON", "syncKeywords": ["faster"]}
+      ],
+      "revealAt": 4.001,
+      "notes": "Apple Keynote Bento spec grid on pure white paper with voice-locked cards",
+      "transitionOut": {"type": "dof-rack", "duration": 0.5}
+    },
+    {
+      "id": "s03_footage_os",
+      "type": "footage",
+      "start": 7.5,
+      "duration": 4.5,
+      "kicker": "AGENTIC CODING · REAL DEMO",
+      "headline": "WRITES AN\nENTIRE OS",
+      "lines": ["FRONTIERSWE V2 · 69.9%", "OSWORLD 2.1 · 89.3%", "OS BUILT FROM SCRATCH"],
+      "syncKeywords": ["operating", "system", "scratch"],
+      "exitStyle": "slide-up",
+      "media": {
+        "src": "media/fable-5-2/anthropic_os.mp4",
+        "badge": "ANTHROPIC LAUNCH FOOTAGE",
+        "source": "anthropic.com/claude-fable-and-mythos-5-2",
+        "caption": "Laptop running an operating system built by Claude"
+      },
+      "revealAt": 8.002,
+      "notes": "Real Anthropic Fable 5.2 OS demo footage",
+      "transitionOut": {"type": "seamless-morph", "duration": 0.5}
+    },
+    {
+      "id": "s04_kinetic_speed",
+      "type": "kinetic",
+      "start": 11.5,
+      "duration": 4.5,
+      "kicker": "FAST MODE & PRICING",
+      "headline": "BUILT TO\nORCHESTRATE",
+      "highlight": "2.5X FAST MODE",
+      "marquee": "$8 INPUT · $40 OUTPUT · $0.20 CACHE READ · 2.5X FAST MODE",
+      "lines": ["$8 PER MTOK INPUT", "2.5X FAST MODE", "30% FASTER DEFAULT", "MULTI-DAY AGENTS"],
+      "exitStyle": "scale-down",
+      "revealAt": 12.003,
+      "notes": "Swiss kinetic poster with SplitFlap kicker, UnderlineWipe & HighlightSweep",
+      "transitionOut": {"type": "ribbon-wrap", "duration": 0.5, "word": "FABLE"}
+    },
+    {
+      "id": "s05_footage_pcb",
+      "type": "footage",
+      "start": 15.5,
+      "duration": 4.5,
+      "kicker": "HARDWARE ENGINEERING",
+      "headline": "DESIGNS REAL\nCIRCUIT BOARDS",
+      "lines": ["3 WORKING ELECTRONIC DEVICES", "DESIGNED FROM SCRATCH"],
+      "syncKeywords": ["circuit", "boards", "three"],
+      "exitStyle": "slide-up",
+      "media": {
+        "src": "media/fable-5-2/anthropic_pcb.mp4",
+        "badge": "ANTHROPIC LAUNCH FOOTAGE",
+        "source": "anthropic.com/claude-fable-and-mythos-5-2",
+        "caption": "Circuit board layout designed and manufactured"
+      },
+      "revealAt": 16.004,
+      "notes": "Real Anthropic Fable 5.2 PCB design footage",
+      "transitionOut": {"type": "wireframe-handoff", "duration": 0.5}
+    },
+    {
+      "id": "s06_footage_robot",
+      "type": "footage",
+      "start": 19.5,
+      "duration": 4.5,
+      "kicker": "EMBODIED ROBOTICS",
+      "headline": "CONTROLS\nROBOT ARMS",
+      "lines": ["ROBODOJO SIM · 64.9%", "UP FROM 27.6% ON 5.1"],
+      "syncKeywords": ["robotics", "sixty-four", "robodojo"],
+      "exitStyle": "slide-up",
+      "media": {
+        "src": "media/fable-5-2/anthropic_robot.mp4",
+        "badge": "ANTHROPIC LAUNCH FOOTAGE",
+        "source": "anthropic.com/claude-fable-and-mythos-5-2",
+        "caption": "Dual robot arms solving physical manipulation"
+      },
+      "revealAt": 20.005,
+      "notes": "Real Anthropic dual robot arm clip",
+      "transitionOut": {"type": "cylinder-wrap", "duration": 0.5}
+    },
+    {
+      "id": "s07_footage_bio",
+      "type": "footage",
+      "start": 23.5,
+      "duration": 4.5,
+      "kicker": "SCIENCE & PROOFS",
+      "headline": "SOLVES REAL\nSCIENCE",
+      "lines": ["BLACK HOLES · 2 OPEN PROOFS", "FERMAT LAST THEOREM · 30 HRS"],
+      "syncKeywords": ["black-hole", "fermat's", "theorem"],
+      "exitStyle": "slide-up",
+      "media": {
+        "src": "media/fable-5-2/anthropic_bio.mp4",
+        "badge": "ANTHROPIC RESEARCH CLIP",
+        "source": "anthropic.com/claude-fable-and-mythos-5-2",
+        "caption": "Protein capsid simulation and scientific modeling"
+      },
+      "revealAt": 24.006,
+      "notes": "Real Anthropic protein capsid clip",
+      "transitionOut": {"type": "liquid-glass-wipe", "duration": 0.5}
+    },
+    {
+      "id": "s08_bento_feats",
+      "type": "bento",
+      "start": 27.5,
+      "duration": 4.5,
+      "kicker": "PRERELEASE BREAKTHROUGHS",
+      "headline": "REAL WORLD\nPROOF",
+      "marquee": "3 DEVICES · 2 BLACK HOLE PROOFS · 30H FERMAT · 64.9% ROBODOJO",
+      "exitStyle": "slide-up",
+      "cards": [
+        {"tag": "HARDWARE", "value": "3", "numericValue": 3, "title": "WORKING DEVICES", "sub": "FROM SCRATCH", "accent": true, "syncKeywords": ["hardware"]},
+        {"tag": "PHYSICS", "value": "2", "numericValue": 2, "title": "BLACK HOLE PROOFS", "sub": "OPEN PROBLEMS", "syncKeywords": ["physics", "proofs"]},
+        {"tag": "MATHS", "value": "30H", "numericValue": 30, "suffix": "H", "title": "FERMAT THEOREM", "sub": "FORMALIZED", "syncKeywords": ["thirty", "hours"]},
+        {"tag": "ROBOTICS", "value": "64.9%", "numericValue": 64.9, "decimals": 1, "suffix": "%", "title": "ROBODOJO SIM", "sub": "VS 27.6% IN 5.1", "syncKeywords": ["robotics"]}
+      ],
+      "revealAt": 28.007,
+      "notes": "Bento breakthrough card showcase synced to voice keywords",
+      "transitionOut": {"type": "card-flip-3d", "duration": 0.5}
+    },
+    {
+      "id": "s09_stats",
+      "type": "stats",
+      "start": 31.5,
+      "duration": 4.5,
+      "kicker": "VERIFIED BENCHMARKS",
+      "headline": "THE NUMBERS",
+      "exitStyle": "slide-up",
+      "stats": [
+        {"label": "FRONTIERSWE V2 · CODING", "value": 69.9, "decimals": 1, "suffix": "%", "source": "anthropic.com · fable 5.2", "syncKeywords": ["sixty-nine", "frontier"]},
+        {"label": "OSWORLD 2.1 · COMPUTER USE", "value": 89.3, "decimals": 1, "suffix": "%", "source": "anthropic.com · fable 5.2", "syncKeywords": ["eighty-nine", "world"]},
+        {"label": "TERMINAL-BENCH-SCIENCE", "value": 74.6, "decimals": 1, "suffix": "%", "source": "anthropic.com · fable 5.2", "syncKeywords": ["world"]}
+      ],
+      "revealAt": 32.009,
+      "notes": "Elevated white Bento stat cards synced to spoken benchmarks",
+      "transitionOut": {"type": "page-turn", "duration": 0.5}
+    },
+    {
+      "id": "s10_terminal",
+      "type": "terminal",
+      "start": 35.5,
+      "duration": 4.5,
+      "kicker": "API DEPLOYMENT · ILLUSTRATIVE",
+      "headline": "SHIP WITH\nFABLE 5.2",
+      "marquee": "CLAUDE API · BEDROCK · GOOGLE CLOUD · MICROSOFT FOUNDRY",
+      "exitStyle": "blur-away",
+      "terminal": [
+        "$ claude --model claude-fable-5-2[1m]",
+        "context       1,000,000 tokens",
+        "max_output    128,000 tokens",
+        "thinking      adaptive (effort=high)",
+        "pricing       $8/MTok in · $40/MTok out",
+        "fast_mode     up to 2.5x ($16 / $80)"
+      ],
+      "revealAt": 36.01,
+      "notes": "Linear/Apple style dark terminal card over white canvas",
+      "transitionOut": {"type": "circular-pan-wrap", "duration": 0.5}
+    },
+    {
+      "id": "s11_outro",
+      "type": "outro",
+      "start": 39.5,
+      "duration": 5.5,
+      "kicker": "PRECISION MOTION",
+      "lines": ["TEJAX STUDIO"],
+      "revealAt": 40.011,
+      "notes": "TEJAX white editorial lock-up"
+    }
+  ],
+  "facts": [
+    {"claim": "Claude Fable 5.2 (claude-fable-5-2) released November 9, 2026 for demanding reasoning and long-horizon agentic work", "source": "https://platform.claude.com/docs/en/models/fable-5-2/overview", "verified": true},
+    {"claim": "1M token context window, 128K max output, adaptive thinking always on, standard pricing $8/MTok input and $40/MTok output", "source": "https://platform.claude.com/docs/en/models/fable-5-2/overview", "verified": true},
+    {"claim": "Generates outputs up to 30% faster than Fable 5.1; optional Fast Mode runs up to 2.5x faster ($16/$80 per MTok)", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "verified": true},
+    {"claim": "Prerelease testing built a working OS, designed 3 electronic devices from scratch, solved 2 open black hole physics problems, and formalized Fermat's Last Theorem in 30 hours", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "verified": true},
+    {"claim": "Benchmarks: FrontierSWE v2 69.9%, OSWorld 2.1 89.3%, Terminal-Bench-Science 0.1 74.6%, RoboDojo Sim 64.9% (vs 27.6% on Fable 5.1)", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "verified": true}
+  ]
+}

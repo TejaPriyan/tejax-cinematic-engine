@@ -1,0 +1,119 @@
+1
+00:00:00,140 --> 00:00:01,327
+Meet Claude Opus five
+
+2
+00:00:01,339 --> 00:00:02,506
+point five built for
+
+3
+00:00:02,518 --> 00:00:03,265
+long-running work
+
+4
+00:00:04,060 --> 00:00:05,374
+Your everyday agentic coding
+
+5
+00:00:05,386 --> 00:00:06,975
+model engineered by Anthropic
+
+6
+00:00:08,060 --> 00:00:09,100
+One million context one
+
+7
+00:00:09,109 --> 00:00:10,354
+hundred twenty-eight K output
+
+8
+00:00:10,399 --> 00:00:11,085
+at four dollars per
+
+9
+00:00:11,094 --> 00:00:11,383
+million
+
+10
+00:00:12,060 --> 00:00:13,231
+Adaptive thinking stays on
+
+11
+00:00:13,241 --> 00:00:14,646
+automatically across coding and
+
+12
+00:00:14,656 --> 00:00:15,400
+knowledge tasks
+
+13
+00:00:16,060 --> 00:00:17,405
+Multimodal text and image
+
+14
+00:00:17,453 --> 00:00:18,953
+input with fast structured
+
+15
+00:00:18,965 --> 00:00:19,369
+output
+
+16
+00:00:20,060 --> 00:00:21,077
+Drop Claude Opus five
+
+17
+00:00:21,087 --> 00:00:21,922
+five straight into your
+
+18
+00:00:21,932 --> 00:00:23,384
+terminal or agent SDK
+
+19
+00:00:24,060 --> 00:00:25,014
+Eighty-seven point two on
+
+20
+00:00:25,023 --> 00:00:26,028
+O S World eighteen
+
+21
+00:00:26,037 --> 00:00:27,398
+hundred Elo on Briefcase
+
+22
+00:00:28,060 --> 00:00:29,047
+Sixty-two point three on
+
+23
+00:00:29,054 --> 00:00:30,027
+Frontier S W E
+
+24
+00:00:30,065 --> 00:00:31,138
+seventy-two point three on
+
+25
+00:00:31,146 --> 00:00:31,400
+search
+
+26
+00:00:32,060 --> 00:00:33,765
+Full repository context massive
+
+27
+00:00:33,776 --> 00:00:34,635
+token headroom half the
+
+28
+00:00:34,645 --> 00:00:35,423
+heavy-tier cost
+
+29
+00:00:36,060 --> 00:00:37,690
+Think longer Build further
+
+30
+00:00:40,060 --> 00:00:41,847
+Precision motion Tayjax

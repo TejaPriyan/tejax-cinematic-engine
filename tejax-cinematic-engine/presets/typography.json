@@ -1,0 +1,49 @@
+{
+  "scale_1080x1920": {
+    "hook_px": "fit to safe width, max 292",
+    "headline_px": "fit, max 216",
+    "kicker_px": 28,
+    "readout_px": 26,
+    "label_px": 24,
+    "stat_px": "min(190, fit)"
+  },
+  "components": {
+    "CharReveal": {
+      "modes": [
+        "rise",
+        "blur",
+        "flip"
+      ],
+      "stagger_frames": 1.6
+    },
+    "MaskReveal": {
+      "dur_frames": 18
+    },
+    "SplitWords": {
+      "stagger_frames": 5
+    },
+    "Extruded3D": {
+      "depth": 22,
+      "angle": 40
+    },
+    "GlitchText": {
+      "intensity": "0..1"
+    },
+    "FragmentText": {
+      "bands": 9
+    },
+    "TerminalType": {
+      "charsPerFrame": 1.15
+    },
+    "StatCounter": {
+      "dur_frames": 36
+    }
+  },
+  "rules": [
+    "max 2-3 lines per headline, <=14 chars per line at hero size",
+    "kicker mono above/below, never competing with the headline",
+    "last headline line in TEJAX red when 2+ lines",
+    "text must sit inside the safe area",
+    "reveal on strong beats only"
+  ]
+}
