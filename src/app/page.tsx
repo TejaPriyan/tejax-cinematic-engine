@@ -3,7 +3,7 @@ import path from "node:path";
 import { LiveReelStudio, type RenderableTransitionInfo, type SpeechSegment, type StudioProject, type StudioReelPreset } from "@/components/LiveReelStudio";
 import { TransitionTriggerButton } from "@/components/TransitionTriggerButton";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
 
 type Tr = { category: string; name: string; status: string };
 type Quality = { overall: number; categories: Record<string, number>; defects: string[] };
